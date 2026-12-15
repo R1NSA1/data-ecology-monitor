@@ -1,0 +1,110 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контур данных · Мониторинг</title><style>
+*{box-sizing:border-box}body{margin:0;color:#142d37;background:#f1f5f6;font:15px/1.5 system-ui,sans-serif}
+header{background:#102e36;color:white;padding:19px 4vw;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{margin-right:auto;font-size:21px;font-weight:720;letter-spacing:-.7px}.logo:before{content:"";display:inline-block;width:14px;height:14px;border:4px solid #5ae1b1;border-radius:50%;margin-right:12px;vertical-align:-3px}
+nav{display:flex;gap:6px;overflow:auto;background:white;border-bottom:1px solid #dae3e5;padding:9px 4vw}
+button,input,select{font:inherit;border:1px solid #ccdadd;border-radius:8px;background:white;padding:9px 12px;color:inherit;max-width:100%}button{cursor:pointer;white-space:nowrap;font-weight:550}button:hover,nav .on{background:#dcf4ea;color:#075e48}nav button{border:0}button.primary{color:white;background:#087657;border-color:#087657}button.danger{color:#ab3025}header button{background:#284852;border:0}
+main{width:min(1360px,93%);margin:28px auto 58px}h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1px}h2{font-size:19px}small,.sub{color:#5d737b;font-size:13px}section,.tile{padding:21px;background:white;border-radius:14px;border:1px solid #dae4e6;min-width:0}section{margin-bottom:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:15px;margin-bottom:16px}.tile b{font-size:32px;display:block;margin:7px 0;letter-spacing:-1px}.tile:first-child{background:#103d40;color:white}.tile:first-child small{color:#b4d9d4}.row{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:13px}label{display:grid;gap:6px;font-size:13px;font-weight:550}input,select{font-size:14px;font-weight:400}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:12px 10px;text-align:left;border-bottom:1px solid #e6eced;vertical-align:top}th{font-size:12px;background:#f3f7f7;white-space:nowrap;color:#52666e}td button{font-size:13px;padding:5px 9px;margin:2px}.wrap{max-width:260px;overflow-wrap:anywhere}.tag{display:inline-block;border-radius:6px;padding:3px 7px;background:#e2f5ed;color:#086146;font-size:12px;margin:2px}.warn{background:#fff1df;color:#87420e}.bar{height:10px;background:#e5efee;border-radius:4px;margin:6px 0 16px;overflow:hidden}.bar i{display:block;background:#159974;height:100%}
+#notice{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#193840;color:white;padding:14px 20px;border-radius:10px;max-width:94vw;z-index:3;box-shadow:0 6px 20px #0002}.login{max-width:445px;margin:9vh auto;padding:32px}.login label{margin:15px 0}.login h1{font-size:29px}details{margin:8px 0}summary{cursor:pointer}svg{width:100%;max-height:140px}.split{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}a{color:#087657}code{overflow-wrap:anywhere}button:disabled{opacity:.5}
+</style><header><div class="logo">Контур данных</div><span id="who"></span></header><nav id="nav" hidden></nav><main id="view"></main><div id="notice" hidden role="status"></div>
+<script>
+const $=id=>document.getElementById(id), E=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
+const num=(n,k=2)=>n==null?'—':Number(n).toLocaleString('ru-RU',{maximumFractionDigits:k})
+const pct=n=>n==null?'—':num(n*100)+'%', date=x=>new Date(x).toLocaleString('ru-RU'), bytes=n=>num(n/1024,2)+' КиБ'
+const tags={duplicate:'Дубликат',dark:'Без обращений',expired:'Срок истёк',version:'Версии',copy:'Копия',missing:'Неполные поля',invalid:'Ошибка даты',failed:'Ошибка проверки'}
+const stages={write:'Запись',read:'Чтение',integrity:'Хеш',cleanup:'Очистка'}
+let S,tab='Обзор',admin,expert,owner,auditor,timer
+function note(t){clearTimeout(timer);$('notice').hidden=false;$('notice').textContent=t;timer=setTimeout(()=>$('notice').hidden=true,5500)}
+async function api(action,data={}){
+ let response=await fetch('/api/'+action,{method:'POST',headers:{'Content-Type':'application/json','X-Monitor':'1'},body:JSON.stringify(data)})
+ let value=await response.json()
+ if(!response.ok){if(response.status===401)login();throw Error(value.detail||'Повторите запрос')}
+ return value
+}
+window.onunhandledrejection=e=>note(e.reason.message)
+function login(){
+ S=null;$('nav').innerHTML='';$('who').innerHTML=''
+ $('view').innerHTML='<section class="login"><h1>Вход в систему</h1><p class="sub">Доступность хранилищ и качество данных</p><form id="auth"><label>Логин<input name="name" required autocomplete="username"></label><label>Пароль<input name="password" type="password" required autocomplete="current-password"></label><div class="row"><button class="primary" value="login">Войти</button><button value="register">Регистрация</button></div><small>Первый зарегистрированный пользователь становится администратором. Минимум 10 символов в пароле.</small></form></section>'
+ $('auth').onsubmit=async e=>{e.preventDefault();await api(e.submitter.value,Object.fromEntries(new FormData(e.target)));tab='Обзор';await refresh()}
+}
+function btn(action,title,id='',cls=''){return '<button type="button" class="'+cls+'" data-act="'+action+'" data-id="'+E(id)+'">'+E(title)+'</button>'}
+function tile(title,n,desc){return '<div class="tile"><small>'+title+'</small><b>'+n+'</b><small>'+desc+'</small></div>'}
+function table(headers,rows){return '<div class="scroll"><table><thead><tr>'+headers.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+(rows.length?'':'<p class="sub">Пока нет записей</p>')+'</div>'}
+function field(name,title,value='',type='text'){return '<label>'+E(title)+'<input required type="'+type+'" name="'+E(name)+'" value="'+E(value)+'" '+(type==='number'?'step="any"':'')+'></label>'}
+function select(name,title,opts,current){return '<label>'+E(title)+'<select name="'+name+'">'+Object.entries(opts).map(([v,t])=>'<option value="'+E(v)+'" '+(v===current?'selected':'')+'>'+E(t)+'</option>').join('')+'</select></label>'}
+function options(items){return Object.fromEntries(items.map(x=>[x,x]))}
+function form(action,body,title){return '<form class="row" data-op="'+action+'">'+body+'<button class="primary">'+title+'</button></form>'}
+function bars(values){let max=Math.max(1,...Object.values(values));return Object.entries(values).map(([k,v])=>'<div class="split"><span>'+E(k)+'</span><b>'+bytes(v)+'</b></div><div class="bar"><i style="width:'+100*v/max+'%"></i></div>').join('')||'Нет данных'}
+function chart(idx){let points=S.trend.filter(t=>t[idx]!=null),max=idx===1?100:Math.max(1,...points.map(t=>t[idx]));let coords=points.map((t,i)=>[12+i*456/Math.max(1,points.length-1),105-t[idx]*90/max]);return '<svg viewBox="0 0 480 120"><path d="M12 15H468M12 60H468M12 105H468" fill="none" stroke="#dce8e7"/><polyline fill="none" stroke="#138669" stroke-width="3" points="'+coords.join(' ')+'"/>'+coords.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="#087657"><title>'+date(points[i][0])+' · '+num(points[i][idx])+'</title></circle>').join('')+'</svg><small>Максимум шкалы '+num(max)+' · снимков '+points.length+'</small>'}
+function overview(){
+ let m=S.score,z=m.sums,n=m.count||1
+ return '<div class="split"><h1>Состояние данных</h1>'+(admin&&!m.count&&!S.rows.length?btn('demo','Загрузить учебный набор','','primary'):'')+'</div><div class="grid">'+tile('Индекс экологичности',num(m.index),'из 100 · выше лучше')+tile('Файлов в каталоге',m.count,bytes(m.size))+tile('Лишние копии',bytes(z.excess||0),pct((z.excess||0)/Math.max(1,m.size))+' объёма')+tile('Пользователи',S.userCount,'Зарегистрировано в системе')+'</div><section><h2>Доступность по источникам</h2>'+stats()+'</section>'+
+ '<div class="grid"><section><h2>Объём по категориям</h2>'+bars(m.categories)+'</section><section><h2>Индекс во времени</h2>'+chart(1)+'</section><section><h2>Рост объёма, байт</h2>'+chart(2)+'</section></div><div class="grid"><section><h2>Типы файлов</h2>'+bars(m.kinds)+'</section><section><h2>Подразделения</h2>'+bars(m.departments)+'</section></div>'+
+ '<section><h2>Качество и сроки</h2>'+table(['Показатель','Объектов','Доля'],Object.entries(tags).map(([k,v])=>[v,z[k]||0,pct((z[k]||0)/n)]))+'<p>Средний возраст '+num(m.avg_days)+' сут. · максимальный '+num(m.max_days)+' сут. · коэффициент сжатия '+num(m.ratio)+'</p></section>'+
+ '<section><h2>Рекомендации и расходы за месяц</h2><p>Хранение '+num(m.cost,8)+' ₽ и '+num(m.energy,9)+' кВт·ч. Из них на объединение дубликатов и неактуальных файлов приходится '+num(m.risk_cost,8)+' ₽ и '+num(m.risk_energy,9)+' кВт·ч.</p><p>После проверки владельцами можно удалить лишние копии и освободить '+bytes(z.excess||0)+'. Экономия составит '+num(m.savings,8)+' ₽ за месяц по заданной ставке.</p><p>Проверьте объекты без обращений ('+(z.dark||0)+') перед архивированием. Уточните метаданные и исправьте ошибки в '+(z.bad||0)+' записях.</p><small>Штрафы в индексе зависят от заполнения лимита (15%), лишних байтов (35%), неактуальных объектов (25%) и записей с ошибками (25%).</small></section>'
+}
+function stats(){return table(['Источник','Успешно','Доступность','p50 / p95, мс','Сбои SHA-256','Сбои очистки'],Object.entries(S.stats).map(([k,x])=>[E(S.targets[k]),x.successes+' / '+x.attempts,pct(x.success_fraction),num(x.successful_p50_ms)+' / '+num(x.successful_p95_ms),x.corrupt,x.cleanup_errors]))}
+function probes(){
+ let source=select('target','Источник',S.targets)+select('size','Объект',{4096:'4 КиБ',65536:'64 КиБ',1048576:'1 МиБ'},'65536')
+ return '<h1>Мониторинг</h1><section><h2>Доля успешных циклов</h2>'+stats()+'<p>Для Yandex Object Storage в России договорный ориентир — <a href="https://yandex.ru/legal/cloud_sla_storage/ru/" target="_blank" rel="noopener">99,98%</a>. '+(S.stats.s3.attempts?'Разница клиентской доли успехов и ориентира, п. п. — '+num(S.stats.s3.success_fraction*100-99.98,3):'Облачных проб S3 пока нет.')+'</p><small>Период и условия SLA отличаются от условий контрольного цикла. Стендовые измерения включают заданные сбои. Облачные пробы требуют настроенного доступа.</small></section>'+
+ (expert?'<section><h2>Разовая проверка</h2>'+form('probe',source+select('fault','Сценарий',{'':'Штатный',...stages}),'Запустить')+'</section>':'')+
+ (admin?'<section><h2>Регулярные проверки</h2>'+form('schedule',source+field('interval','Период, с · 0 для отключения',300,'number'),'Применить')+Object.values(S.jobs).map(j=>E(S.targets[j.target])+' · '+j.interval+' с · '+bytes(j.size)).join('<br>')+'</section>':'')+
+ '<section><div class="split"><h2>Журнал проб</h2>'+btn('export','Скачать JSON')+'</div><div class="row" id="probe-filter">'+select('target','Источник',{'':'Все',...S.targets})+select('status','Результат',{'':'Все',ok:'Успех',corrupt:'Хеш',unavailable:'Отказ',cleanup:'Очистка'})+'</div><div id="probe-rows"></div></section>'
+}
+function probeRows(){
+ let [t,s]=[...$('probe-filter').querySelectorAll('select')].map(e=>e.value)
+ let rows=S.rows.filter(r=>(!t||r.target===t)&&(!s||(s==='cleanup'?r.sample.cleanup_error:r.sample.outcome===s)))
+ $('probe-rows').innerHTML=table(['Когда','Источник','Размер','Результат','Цикл, мс','Очистка'],rows.map(r=>{let x=r.sample;return [date(x.started_utc),E(S.targets[r.target]),bytes(r.size),x.outcome==='ok'?'<span class="tag">Успех</span>':'<span class="tag warn">'+E(stages[x.failed_stage])+'</span>',num(x.elapsed_ms),x.cleanup_error?'Сбой':'Выполнена']}))
+}
+function catalogue(){
+ return '<h1>Каталог файлов</h1>'+(!auditor?'<section><h2>Новый объект</h2>'+form('add','<label>Файл до 10 МиБ<input type="file" name="binary" required></label>'+select('category','Категория',options(Object.keys(S.rules.retention)))+field('department','Подразделение'),'Добавить')+(expert?btn('inventory','Сканировать папку inbox'):'')+'</section>':'')+
+ '<section><form class="row" id="filters"><label>Поиск<input name="q" placeholder="Имя, тип, владелец, хеш"></label><label>От, байт<input name="min" type="number" min="0"></label><label>До, байт<input name="max" type="number" min="0"></label><label>Обращение до<input name="date" type="date"></label>'+select('flag','Состояние',{'':'Все',...tags,archived:'Архив'})+select('sort','Порядок',{name:'По имени',size:'Сначала крупные',accessed:'Давно открытые',created:'Сначала новые'})+'</form><div id="files"></div></section>'
+}
+function catalogueRows(){
+ let d=Object.fromEntries(new FormData($('filters'))),flags=S.score.flags
+ let rows=S.files.filter(f=>[f.name,f.kind,f.owner,f.department,f.category,f.sha256].join(' ').toLowerCase().includes(d.q.toLowerCase())&&f.size>=Number(d.min)&&(!d.max||f.size<=Number(d.max))&&(!d.date||f.accessed.slice(0,10)<=d.date)&&(!d.flag||(d.flag==='archived'?f.archived:flags[f.id].includes(d.flag))))
+ rows.sort((a,b)=>d.sort==='size'?b.size-a.size:d.sort==='created'?b.created.localeCompare(a.created):a[d.sort].localeCompare(b[d.sort],'ru'))
+ $('files').innerHTML=table(['Файл и метаданные','Владелец','Объём','Признаки','Действия'],rows.map(f=>[
+ '<div class="wrap"><b>'+E(f.name)+'</b><br>'+E(f.category)+' · '+E(f.department)+'<details><summary>Подробнее</summary>Создан '+date(f.created)+'<br>Изменён '+date(f.modified)+'<br>Обращение '+date(f.accessed)+'<br>SHA-256 <code>'+E(f.sha256)+'</code></details></div>',E(f.owner),bytes(f.size),
+ (f.archived?'<span class="tag">Архив</span>':'')+flags[f.id].map(k=>'<span class="tag warn">'+tags[k]+'</span>').join('')+(f.verified_copy?' ✓':'')+' '+E(f.request),
+ auditor?'Просмотр':btn('download','Скачать',f.id)+btn('edit','Правка',f.id)+(expert&&flags[f.id].includes('duplicate')?btn('confirm-copy','Подтвердить копию',f.id):'')+(admin?btn('archive',f.archived?'Вернуть':'В архив',f.id)+btn('delete','Удалить',f.id,'danger'):btn('request','Заявка',f.id))]))
+}
+function settings(){let p=S.rules;return '<h1>Правила хранения</h1><section><h2>Сроки и удельные показатели</h2>'+form('rules',field('dark','Неактивность, дни',p.dark,'number')+field('budget','Лимит, МиБ',p.budget,'number')+field('price','₽ / ГиБ в месяц',p.price,'number')+field('energy','кВт·ч / ГиБ в месяц',p.energy,'number')+Object.entries(p.retention).map(([k,v])=>field(k,k+' · дни',v,'number')).join(''),'Сохранить')+'<p>По истечении срока система помечает объект архивным. Удаление подтверждает администратор. Архив входит в общий объём.</p></section>'}
+function copies(){return '<h1>Резервные копии</h1><section><p>В снимок входят файлы, правила и результаты проб. Перед восстановлением система сохраняет текущие данные.</p><div class="row">'+btn('full','Полная копия','','primary')+btn('inc','Инкрементальная')+'</div>'+table(['Снимок · UTC','Действия'],S.backups.map(k=>[E(k),btn('verify','Проверить SHA-256',k)+btn('restore','Восстановить',k)]))+'</section>'}
+function users(){return '<h1>Пользователи</h1><section>'+table(['Логин','Доступ'],Object.entries(S.users).map(([k,v])=>[E(k),k===S.user.name?E(v):form('role','<input type="hidden" name="id" value="'+E(k)+'">'+select('role','Роль',options(S.roles),v),'Применить')]))+'</section>'}
+function about(){return '<h1>Об авторе</h1><section><h2>'+E(S.author)+'</h2><p>ИД23-2 · Финансовый университет при Правительстве Российской Федерации</p><p>Система мониторинга фактической доступности данных в облачных сервисах</p><p>В проекте использованы Python, FastAPI, SQLAlchemy, HTTP API и SHA-256. Практическая часть включает моделирование отказов и измерение задержек.</p><p>'+E(S.start)+' — '+E(S.end)+'</p><p>Связь · '+E(S.contact||'через ЭИОС Финансового университета, группа ИД23-2')+'</p></section>'}
+function render(){
+ let pages={'Обзор':overview,'Мониторинг':probes,'Каталог':catalogue}
+ if(expert)pages['Правила']=settings
+ if(admin){pages['Копии']=copies;pages['Пользователи']=users}
+ if(admin||auditor)pages['Аудит']=()=>'<h1>Журнал изменений</h1><section>'+btn('export','Выгрузить отчёт')+table(['Время','Пользователь','Операция','Подробности'],S.audit.map(a=>[date(a.time),E(a.user),E(a.action),E(a.detail)]))+'</section>'
+ pages['Об авторе']=about
+ if(!pages[tab])tab='Обзор'
+ $('who').innerHTML=E(S.user.name)+' · '+S.user.role+' '+btn('refresh','Обновить')+' '+btn('logout','Выйти')
+ $('nav').innerHTML=Object.keys(pages).map(k=>btn('page',k,k,k===tab?'on':'')).join('')
+ $('view').innerHTML=pages[tab]()
+ if($('filters')){$('filters').oninput=catalogueRows;$('filters').onsubmit=e=>e.preventDefault();catalogueRows()}
+ if($('probe-filter')){$('probe-filter').onchange=probeRows;probeRows()}
+}
+async function refresh(){S=await api('state');admin=S.user.role==='Администратор';expert=admin||S.user.role==='Специалист';owner=S.user.role==='Владелец';auditor=S.user.role==='Аудитор';render()}
+function download(name,blob){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+async function change(action,data){let v=await api(action,data);if(v.content!==undefined){download(v.name,new Blob([Uint8Array.from(atob(v.content),c=>c.charCodeAt(0))]))}if(v.message)note(v.message);await refresh()}
+document.addEventListener('submit',async e=>{
+ let op=e.target.dataset.op;if(!op)return;e.preventDefault();let d=Object.fromEntries(new FormData(e.target))
+ if(op==='add'){let f=d.binary;if(f.size>10485760)return note('Максимальный размер файла — 10 МиБ');d.name=f.name;d.content=await new Promise((ok,fail)=>{let r=new FileReader();r.onload=()=>ok(r.result.split(',')[1]);r.onerror=fail;r.readAsDataURL(f)});delete d.binary}
+ e.submitter.disabled=true;try{await change(op,d)}finally{e.submitter.disabled=false}
+})
+document.addEventListener('click',async e=>{
+ let b=e.target.closest('[data-act]');if(!b)return;let a=b.dataset.act,id=b.dataset.id,d={id}
+ if(a==='page'){tab=id;render();return}
+ if(a==='logout'){await api(a);login();return}
+ if(a==='refresh')return refresh()
+ if(a==='export')return download('monitoring.json',new Blob([JSON.stringify({stats:S.stats,rows:S.rows,metrics:S.score,audit:S.audit},null,2)],{type:'application/json'}))
+ if(a==='edit'){let f=S.files.find(x=>x.id===id);d.department=prompt('Подразделение',f.department);if(d.department===null)return;d.category=prompt('Категория · '+Object.keys(S.rules.retention).join(', '),f.category);if(!d.category)return}
+ if(a==='request'){d.request=prompt('Введите «Архив» или «Удаление»','Архив');if(!d.request)return}
+ if(['restore','delete'].includes(a)){d.confirm=confirm(a==='delete'?'Удалить файл из каталога после создания полной копии?':'Заменить каталог, правила и пробы выбранным снимком?');if(!d.confirm)return}
+ b.disabled=true;try{await change(a,d)}finally{b.disabled=false}
+})
+refresh().catch(e=>{login();if(e.message!=='Войдите в систему')note(e.message)})
+</script></html>
