@@ -1,0 +1,3740 @@
+[
+  {
+    "target": "disk-demo",
+    "size": 4096,
+    "calls": 198,
+    "summary": {
+      "attempts": 40,
+      "successes": 37,
+      "unavailable": 2,
+      "corrupt": 1,
+      "failed_stages": {
+        "write": 1,
+        "read": 1,
+        "integrity": 1
+      },
+      "cleanup_errors": 1,
+      "success_fraction": 0.925,
+      "wilson_95": [
+        0.8013576647568946,
+        0.9741639742254119
+      ],
+      "successful_p50_ms": 3.186124999956519,
+      "successful_p95_ms": 3.8501250000990694
+    },
+    "samples": [
+      {
+        "started_utc": "2026-12-15T17:58:15.536389+00:00",
+        "object_key": "data-ecology-probe-6bc7e294b9834948ac8c70c17325f427.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 7.318208000469895,
+        "stage_ms": {
+          "write": 6.172166999931505,
+          "read": 1.1357920002410538,
+          "integrity": 0.006833000043116044,
+          "cleanup": 0.5582089997915318
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.551498+00:00",
+        "object_key": "data-ecology-probe-840fb8de8cf744a4ad06e4f7fa534d1a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.645042000040121,
+        "stage_ms": {
+          "write": 1.4736670000274898,
+          "read": 1.1643339994407143,
+          "integrity": 0.004208000063954387,
+          "cleanup": 0.5712920001315069
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.561543+00:00",
+        "object_key": "data-ecology-probe-5ca3626fa7a446f3a08ff66cef6ac49c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.1818750001330045,
+        "stage_ms": {
+          "write": 1.1362909999661497,
+          "read": 1.0404169997855206,
+          "integrity": 0.0033749993235687725,
+          "cleanup": 0.5365420001908205
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.571140+00:00",
+        "object_key": "data-ecology-probe-4f665dde0b3546ac8a1b7c42d954b8e1.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.449042000080226,
+        "stage_ms": {
+          "write": 1.2989169999855221,
+          "read": 1.1445420004747575,
+          "integrity": 0.003541999831213616,
+          "cleanup": 0.5684999996447004
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.580886+00:00",
+        "object_key": "data-ecology-probe-e79ffc69adc24407b682d630977fe4d4.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.7479999998831772,
+        "stage_ms": {
+          "write": 1.4346669995575212,
+          "read": 1.307292000092275,
+          "integrity": 0.003916999958164524,
+          "cleanup": 0.683457999912207
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.590882+00:00",
+        "object_key": "data-ecology-probe-090bd28bc6f64b0b89900165bc70ae75.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.4592919999122387,
+        "stage_ms": {
+          "write": 1.3416659994618385,
+          "read": 1.11204099994211,
+          "integrity": 0.0035410002965363674,
+          "cleanup": 0.5594589993052068
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.600912+00:00",
+        "object_key": "data-ecology-probe-40f17712d6754d9696b75d68e3ce434f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.8670829997281544,
+        "stage_ms": {
+          "write": 1.501125000686443,
+          "read": 1.360290999400604,
+          "integrity": 0.0035410002965363674,
+          "cleanup": 0.6799169996156706
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.611155+00:00",
+        "object_key": "data-ecology-probe-380cfe46f34248e4b0267c3604c495cb.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.754416000243509,
+        "stage_ms": {
+          "write": 1.3963749997856212,
+          "read": 1.351625000097556,
+          "integrity": 0.004208999598631635,
+          "cleanup": 0.7787919994370895
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.621454+00:00",
+        "object_key": "data-ecology-probe-c977a763bf654ce3bb0ba495a7f1c7b7.bin",
+        "outcome": "unavailable",
+        "failed_stage": "write",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 1.48137499945733,
+        "stage_ms": {
+          "write": 1.4654590004283818,
+          "cleanup": 0.7606660001329146
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.630348+00:00",
+        "object_key": "data-ecology-probe-39f1a942b04848e09dde6d1e1fcd4ec4.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.042708000066341,
+        "stage_ms": {
+          "write": 1.524833000075887,
+          "read": 1.5110829999684938,
+          "integrity": 0.00437500057159923,
+          "cleanup": 0.7604589991387911
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.641112+00:00",
+        "object_key": "data-ecology-probe-7882dc242244416f8545a7b6c7313022.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.480166999703215,
+        "stage_ms": {
+          "write": 1.285207999899285,
+          "read": 1.1889580000570277,
+          "integrity": 0.003791999915847555,
+          "cleanup": 0.6098750000091968
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.651511+00:00",
+        "object_key": "data-ecology-probe-6a3db4ae7eca43c5b0f70c7eb6408704.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.145334000691946,
+        "stage_ms": {
+          "write": 1.6008330003387528,
+          "read": 1.5378329999293783,
+          "integrity": 0.004167000042798463,
+          "cleanup": 0.7274170002347091
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.662538+00:00",
+        "object_key": "data-ecology-probe-b7238010c3b7443eaf6d2d75311a95c7.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.2934159999058465,
+        "stage_ms": {
+          "write": 1.6433749997304403,
+          "read": 1.6431659996669623,
+          "integrity": 0.0044169992179377005,
+          "cleanup": 0.8050840006035287
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.674573+00:00",
+        "object_key": "data-ecology-probe-198e42d43d7542819aa4ac1fea009839.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.809999999954016,
+        "stage_ms": {
+          "write": 1.519249999546446,
+          "read": 1.2840839999626041,
+          "integrity": 0.004333000106271356,
+          "cleanup": 0.6492089996754657
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.685555+00:00",
+        "object_key": "data-ecology-probe-74ca0d53b08b42fb930b91100088312a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.403541999432491,
+        "stage_ms": {
+          "write": 1.8232089996672585,
+          "read": 1.5733749996797997,
+          "integrity": 0.0043340005504433066,
+          "cleanup": 0.7557500002803863
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.697282+00:00",
+        "object_key": "data-ecology-probe-267d4844efcc426e9f8e67fc449cfaaa.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.3168329991895007,
+        "stage_ms": {
+          "write": 1.6427919999841833,
+          "read": 1.6670420000082231,
+          "integrity": 0.004583999725582544,
+          "cleanup": 0.8072079999692505
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.703175+00:00",
+        "object_key": "data-ecology-probe-0506e697e8bc49e491695996f8e503e9.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.0512920002365718,
+        "stage_ms": {
+          "write": 1.5304580001611612,
+          "read": 1.5144579992920626,
+          "integrity": 0.004083000021637417,
+          "cleanup": 0.7242080000651185
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.714301+00:00",
+        "object_key": "data-ecology-probe-6cb43ad6bc1842029415f2f1dca2483c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.425709000111965,
+        "stage_ms": {
+          "write": 1.831792000302812,
+          "read": 1.5867920001255698,
+          "integrity": 0.0045000006139162,
+          "cleanup": 0.8170829996743123
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.725743+00:00",
+        "object_key": "data-ecology-probe-9a4ece55b8594f579b39916586e5d579.bin",
+        "outcome": "unavailable",
+        "failed_stage": "read",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 2.9615829998874688,
+        "stage_ms": {
+          "write": 1.4540829997713445,
+          "read": 1.4887080005792086,
+          "cleanup": 0.690208000378334
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.737366+00:00",
+        "object_key": "data-ecology-probe-154a577b40b54bab998bb150ab35b5c4.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.080542000134301,
+        "stage_ms": {
+          "write": 1.6308750000462169,
+          "read": 1.4424579994738451,
+          "integrity": 0.004792000254383311,
+          "cleanup": 0.7241249995786347
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.748602+00:00",
+        "object_key": "data-ecology-probe-88bc7f32905d409dabd4711171b1ba47.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.689125000164495,
+        "stage_ms": {
+          "write": 1.999666999836336,
+          "read": 1.6819579996081302,
+          "integrity": 0.004874999831372406,
+          "cleanup": 0.7940830000734422
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.759749+00:00",
+        "object_key": "data-ecology-probe-b777dd7b8ee0483fbc8e03da43ec5a11.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.9852919997210847,
+        "stage_ms": {
+          "write": 1.4382500003193854,
+          "read": 1.539500000035332,
+          "integrity": 0.00504200033901725,
+          "cleanup": 0.789458999861381
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.771434+00:00",
+        "object_key": "data-ecology-probe-eaf9bb2b25d94f5fbce66d25b207a48b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.3828329997049877,
+        "stage_ms": {
+          "write": 1.8230839996249415,
+          "read": 1.5526670003964682,
+          "integrity": 0.004583999725582544,
+          "cleanup": 0.7222080002975417
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.776603+00:00",
+        "object_key": "data-ecology-probe-90d98a9493784f47899a6dfb5d79d34b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.922000000580738,
+        "stage_ms": {
+          "write": 1.5414999998029089,
+          "read": 1.3740839995080023,
+          "integrity": 0.004000000444648322,
+          "cleanup": 0.6669169997621793
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.788158+00:00",
+        "object_key": "data-ecology-probe-f719b065596d40d284601e30cb4d946f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.3926249998330604,
+        "stage_ms": {
+          "write": 1.744291999784764,
+          "read": 1.6410409998570685,
+          "integrity": 0.004667000212066341,
+          "cleanup": 0.854583000545972
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.799962+00:00",
+        "object_key": "data-ecology-probe-7fd77adfc1b84b98965a1c96db3e918e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.5415830006968463,
+        "stage_ms": {
+          "write": 1.8882499998653657,
+          "read": 1.64620899977308,
+          "integrity": 0.0045829992814105935,
+          "cleanup": 0.767791999351175
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.811760+00:00",
+        "object_key": "data-ecology-probe-ce6fa25ff5ee4385be1656ba01dfcfe6.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.1630410003344878,
+        "stage_ms": {
+          "write": 1.628750000236323,
+          "read": 1.5275420000762097,
+          "integrity": 0.004250000529282261,
+          "cleanup": 0.7798329997967812
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.823078+00:00",
+        "object_key": "data-ecology-probe-235164376b0f414995528df8d650580c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.1968330004019663,
+        "stage_ms": {
+          "write": 1.6936669999267906,
+          "read": 1.4959170002839528,
+          "integrity": 0.004458999683265574,
+          "cleanup": 0.7367910002358258
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.834067+00:00",
+        "object_key": "data-ecology-probe-a447accb9868492da43a574163b7351b.bin",
+        "outcome": "corrupt",
+        "failed_stage": "integrity",
+        "error_type": "sha256_mismatch",
+        "cleanup_error": null,
+        "elapsed_ms": 3.2288339998558513,
+        "stage_ms": {
+          "write": 1.6742090001571341,
+          "read": 1.5476670005227788,
+          "integrity": 0.004208000063954387,
+          "cleanup": 0.7783330001984723
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.845586+00:00",
+        "object_key": "data-ecology-probe-4eafa70c187e4e2d91553d6c2397142f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.1084579995876993,
+        "stage_ms": {
+          "write": 1.5587080006298493,
+          "read": 1.5430000003107125,
+          "integrity": 0.004417000127432402,
+          "cleanup": 0.7686660001127166
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.856824+00:00",
+        "object_key": "data-ecology-probe-985b98f7c81c4bda9a36be10670dc7a8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.4161659996243543,
+        "stage_ms": {
+          "write": 1.7023750006046612,
+          "read": 1.7060420004781918,
+          "integrity": 0.00491599985252833,
+          "cleanup": 0.8212079992517829
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.868719+00:00",
+        "object_key": "data-ecology-probe-bae8acf9096844d0b433da0f7abe9446.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.7739170002168976,
+        "stage_ms": {
+          "write": 1.9098330003544106,
+          "read": 1.855874999819207,
+          "integrity": 0.004999999873689376,
+          "cleanup": 0.9132080003837473
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.880909+00:00",
+        "object_key": "data-ecology-probe-8246761c69fe403d87d79080a7e9b85e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.4616659995663213,
+        "stage_ms": {
+          "write": 1.7854590005299542,
+          "read": 1.6689579997546389,
+          "integrity": 0.004667000212066341,
+          "cleanup": 0.8422920000157319
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.892383+00:00",
+        "object_key": "data-ecology-probe-82092f69f5094931b084262e036567ac.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.500916999655601,
+        "stage_ms": {
+          "write": 1.7472500003350433,
+          "read": 1.7449159995521768,
+          "integrity": 0.005832999704580288,
+          "cleanup": 0.8992080001917202
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.904504+00:00",
+        "object_key": "data-ecology-probe-83afb1e2eb214d9fbfe0dfed5277808e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.6107919995629345,
+        "stage_ms": {
+          "write": 1.8677500002013403,
+          "read": 1.7334579997623223,
+          "integrity": 0.006792000021960121,
+          "cleanup": 0.826624999717751
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.916257+00:00",
+        "object_key": "data-ecology-probe-b11c23ff467e49c7a503d01783d38f2c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.171457999997074,
+        "stage_ms": {
+          "write": 1.5789999997650739,
+          "read": 1.584999999977299,
+          "integrity": 0.004708000233222265,
+          "cleanup": 0.8063330005825264
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.927254+00:00",
+        "object_key": "data-ecology-probe-7899d405708644bda7e9208cc7e59040.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.186124999956519,
+        "stage_ms": {
+          "write": 1.5533329997197143,
+          "read": 1.625041999432142,
+          "integrity": 0.005333999979484361,
+          "cleanup": 0.895499999387539
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.938895+00:00",
+        "object_key": "data-ecology-probe-2e3b23acb2cf451790e779caa29f8abf.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.433457999562961,
+        "stage_ms": {
+          "write": 1.7598750000615837,
+          "read": 1.6684160000295378,
+          "integrity": 0.002957999640784692,
+          "cleanup": 0.6219999995664693
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.950515+00:00",
+        "object_key": "data-ecology-probe-f93aff1749e541b9a9f0e9b54ef5a49a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": "HttpError",
+        "elapsed_ms": 3.506957999888982,
+        "stage_ms": {
+          "write": 1.5954999998939456,
+          "read": 1.9053340001846664,
+          "integrity": 0.0038329999370034784,
+          "cleanup": 0.9234999997715931
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.962679+00:00",
+        "object_key": "data-ecology-probe-61673b8144c945599a52965cdcd76e9e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.8501250000990694,
+        "stage_ms": {
+          "write": 2.056917000118119,
+          "read": 1.7856670001492603,
+          "integrity": 0.004874999831372406,
+          "cleanup": 0.7845830004953314
+        }
+      }
+    ]
+  },
+  {
+    "target": "s3-demo",
+    "size": 4096,
+    "calls": 119,
+    "summary": {
+      "attempts": 40,
+      "successes": 37,
+      "unavailable": 2,
+      "corrupt": 1,
+      "failed_stages": {
+        "write": 1,
+        "read": 1,
+        "integrity": 1
+      },
+      "cleanup_errors": 1,
+      "success_fraction": 0.925,
+      "wilson_95": [
+        0.8013576647568946,
+        0.9741639742254119
+      ],
+      "successful_p50_ms": 2.620041000227502,
+      "successful_p95_ms": 3.134374999717693
+    },
+    "samples": [
+      {
+        "started_utc": "2026-12-15T17:58:15.975075+00:00",
+        "object_key": "data-ecology-probe-2d61dee53b5449a48008555cd948d70f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 1.749959000335366,
+        "stage_ms": {
+          "write": 0.9505409998382675,
+          "read": 0.7939580000311253,
+          "integrity": 0.00345799981005257,
+          "cleanup": 0.7376249996013939
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.985379+00:00",
+        "object_key": "data-ecology-probe-579d66bd4a7648389b2710d5e734c3bf.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.1990409995851223,
+        "stage_ms": {
+          "write": 1.0181249999732245,
+          "read": 1.1722499993993551,
+          "integrity": 0.004958000317856204,
+          "cleanup": 0.9061250002559973
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:15.995798+00:00",
+        "object_key": "data-ecology-probe-8719dd798ddc4696bc316ebf5ef72409.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.1157080000193673,
+        "stage_ms": {
+          "write": 1.0416250006528571,
+          "read": 1.0639580004863092,
+          "integrity": 0.006833000043116044,
+          "cleanup": 1.0334170001442544
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.006895+00:00",
+        "object_key": "data-ecology-probe-6ee8a33a35ca447fa493e6f052e20247.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 1.961416999620269,
+        "stage_ms": {
+          "write": 1.0251670000798185,
+          "read": 0.9302500002377201,
+          "integrity": 0.0034169997888966464,
+          "cleanup": 0.8244169994213735
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.017200+00:00",
+        "object_key": "data-ecology-probe-f75533aadec54f5aadaa2d6bc625bbed.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.118707999215985,
+        "stage_ms": {
+          "write": 1.0547910005698213,
+          "read": 1.0574580001048162,
+          "integrity": 0.0038750004023313522,
+          "cleanup": 1.1208750001969747
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.027597+00:00",
+        "object_key": "data-ecology-probe-0f0d381d2adc479bafa022bd8315008e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 1.819874999455351,
+        "stage_ms": {
+          "write": 0.9104589998969459,
+          "read": 0.9027500000229338,
+          "integrity": 0.004083000021637417,
+          "cleanup": 1.0897500005739857
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.038124+00:00",
+        "object_key": "data-ecology-probe-7ea7324813084c26aa62ad4267ad289e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.1235840004010242,
+        "stage_ms": {
+          "write": 1.1668329998428817,
+          "read": 0.9487080005783355,
+          "integrity": 0.004958000317856204,
+          "cleanup": 1.0553329993854277
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.049150+00:00",
+        "object_key": "data-ecology-probe-7519e08408104b09a80e5549f0751e7b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.223999999841908,
+        "stage_ms": {
+          "write": 1.2595829994097585,
+          "read": 0.9575000003678724,
+          "integrity": 0.004083000021637417,
+          "cleanup": 1.1372909993951907
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.059734+00:00",
+        "object_key": "data-ecology-probe-9bef7d6873c5438ea86ba2f632b6f1b7.bin",
+        "outcome": "unavailable",
+        "failed_stage": "write",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 0.7786659998600953,
+        "stage_ms": {
+          "write": 0.7628750008734642,
+          "cleanup": 0.7155829998737318
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.068997+00:00",
+        "object_key": "data-ecology-probe-663d27f875784320865bdffa3363ce97.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.620041000227502,
+        "stage_ms": {
+          "write": 1.307249999626947,
+          "read": 1.3027909999436815,
+          "integrity": 0.006166999810375273,
+          "cleanup": 1.1472500000309083
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.074158+00:00",
+        "object_key": "data-ecology-probe-d1962619def7493286fb91fd9e0269ae.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 1.6486249996887636,
+        "stage_ms": {
+          "write": 0.9292499998991843,
+          "read": 0.7145420004235348,
+          "integrity": 0.0030829996831016615,
+          "cleanup": 0.6835000003775349
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.085326+00:00",
+        "object_key": "data-ecology-probe-436b084fbb284211b7417bf871e6dd93.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.5358340001039323,
+        "stage_ms": {
+          "write": 1.7174170006910572,
+          "read": 1.8080829995597014,
+          "integrity": 0.006291999852692243,
+          "cleanup": 1.2205419998281286
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.098175+00:00",
+        "object_key": "data-ecology-probe-1e270ec83410455f926f1c3d4a069856.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.890959000069415,
+        "stage_ms": {
+          "write": 1.5871249997871928,
+          "read": 1.293832999181177,
+          "integrity": 0.005832999704580288,
+          "cleanup": 1.2408749998940038
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.109584+00:00",
+        "object_key": "data-ecology-probe-1df9b0ed1e9f4088bb1103d7b59972a8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.2502500005430193,
+        "stage_ms": {
+          "write": 1.156792000074347,
+          "read": 1.082957999642531,
+          "integrity": 0.006999999641266186,
+          "cleanup": 1.1017499991794466
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.120344+00:00",
+        "object_key": "data-ecology-probe-a69b81e7447d45c28a2ae9e28d1ab88a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.720999999837659,
+        "stage_ms": {
+          "write": 1.4389580001079594,
+          "read": 1.2719579999611597,
+          "integrity": 0.006209000275703147,
+          "cleanup": 1.104250000025786
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.131652+00:00",
+        "object_key": "data-ecology-probe-616fa23710294953a384c6fd63081e6d.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.811874999679276,
+        "stage_ms": {
+          "write": 1.3845000003129826,
+          "read": 1.4174170000842423,
+          "integrity": 0.005916999725741334,
+          "cleanup": 1.2227500001245062
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.143106+00:00",
+        "object_key": "data-ecology-probe-dd91f5eee5c746709b73e44d7acc6336.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.3854579994804226,
+        "stage_ms": {
+          "write": 1.2372920000416343,
+          "read": 1.1374160003470024,
+          "integrity": 0.00704200010659406,
+          "cleanup": 0.9815840003284393
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.153793+00:00",
+        "object_key": "data-ecology-probe-887a148fd99e4bb59d907c0169c684cb.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.3217080006361357,
+        "stage_ms": {
+          "write": 1.202415999614459,
+          "read": 1.111167000090063,
+          "integrity": 0.005208000402490143,
+          "cleanup": 1.0483750002094894
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.164698+00:00",
+        "object_key": "data-ecology-probe-3cdeee3d54ad441598a0e8999e068b4a.bin",
+        "outcome": "unavailable",
+        "failed_stage": "read",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 2.3544999994555837,
+        "stage_ms": {
+          "write": 1.2194590008220985,
+          "read": 1.1052910003854777,
+          "cleanup": 0.929958000597253
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.175756+00:00",
+        "object_key": "data-ecology-probe-5f2864760df546f08387ef712214e058.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.2639589997197618,
+        "stage_ms": {
+          "write": 1.1852499992528465,
+          "read": 1.0697079997044057,
+          "integrity": 0.005582999619946349,
+          "cleanup": 0.9972910002034041
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.186087+00:00",
+        "object_key": "data-ecology-probe-56d99a54a6d943a697a9c78cff31acb8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.134374999717693,
+        "stage_ms": {
+          "write": 1.5524580003329902,
+          "read": 1.5714999999545398,
+          "integrity": 0.006166999810375273,
+          "cleanup": 1.2320000005274778
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.198109+00:00",
+        "object_key": "data-ecology-probe-2cbe6a39446e407abd8eb580bc3e0ea1.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.9501250000976142,
+        "stage_ms": {
+          "write": 1.4403329996639513,
+          "read": 1.500625000517175,
+          "integrity": 0.005500000042957254,
+          "cleanup": 1.1451250002210145
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.209655+00:00",
+        "object_key": "data-ecology-probe-3aba30df00784598ae2bc438dd146965.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.736832999289618,
+        "stage_ms": {
+          "write": 1.435916999980691,
+          "read": 1.2908329999845591,
+          "integrity": 0.006082999789214227,
+          "cleanup": 1.1136250004710746
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.221415+00:00",
+        "object_key": "data-ecology-probe-eaa1a3e10cd04b999bc40e54bd525658.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.9829580007572076,
+        "stage_ms": {
+          "write": 1.5992079997886322,
+          "read": 1.373500000227068,
+          "integrity": 0.00599999930273043,
+          "cleanup": 1.2442910001482232
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.232754+00:00",
+        "object_key": "data-ecology-probe-8ef4093150814760b95a4f4da1d98e2f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.929915999629884,
+        "stage_ms": {
+          "write": 1.502916999925219,
+          "read": 1.4174999996612314,
+          "integrity": 0.005916999725741334,
+          "cleanup": 1.2887919992863317
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.244274+00:00",
+        "object_key": "data-ecology-probe-717a8eaac92f435587cf3273adf5fe6e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.7532080002856674,
+        "stage_ms": {
+          "write": 1.4222499994502869,
+          "read": 1.3213749998612911,
+          "integrity": 0.005750000127591193,
+          "cleanup": 1.3349999999263673
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.259033+00:00",
+        "object_key": "data-ecology-probe-c118b1956e3a42ab8a645a7ab961afcf.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.734624999902735,
+        "stage_ms": {
+          "write": 1.433833000191953,
+          "read": 1.2905829998999252,
+          "integrity": 0.006333000783342868,
+          "cleanup": 1.194417000078829
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.270516+00:00",
+        "object_key": "data-ecology-probe-227d56cecfa44ee187680491949f5a8b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.8807080007027253,
+        "stage_ms": {
+          "write": 1.530500000626489,
+          "read": 1.3397500006249174,
+          "integrity": 0.00637500033917604,
+          "cleanup": 1.352792000034242
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.282719+00:00",
+        "object_key": "data-ecology-probe-375bbe5b222a49e499cca745d4164bb1.bin",
+        "outcome": "corrupt",
+        "failed_stage": "integrity",
+        "error_type": "sha256_mismatch",
+        "cleanup_error": null,
+        "elapsed_ms": 2.9495420003513573,
+        "stage_ms": {
+          "write": 1.5345000001616427,
+          "read": 1.4039170000614831,
+          "integrity": 0.006708000000799075,
+          "cleanup": 1.277624999602267
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.294183+00:00",
+        "object_key": "data-ecology-probe-a39f9d7aed534717b81f5cdc1c830fdb.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.6388329997644178,
+        "stage_ms": {
+          "write": 1.3407080004981253,
+          "read": 1.2886670001535094,
+          "integrity": 0.005875000169908162,
+          "cleanup": 1.1817920003522886
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.305743+00:00",
+        "object_key": "data-ecology-probe-375ea6c19de04f469fbd0cd03d84888e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.748500000052445,
+        "stage_ms": {
+          "write": 1.4177909997670213,
+          "read": 1.3200419998611324,
+          "integrity": 0.00637500033917604,
+          "cleanup": 1.231917000040994
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.316995+00:00",
+        "object_key": "data-ecology-probe-38be9d95fe8e4db1801302c04c0807b4.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.8859160001957207,
+        "stage_ms": {
+          "write": 1.5019589991425164,
+          "read": 1.373750000311702,
+          "integrity": 0.005957999746897258,
+          "cleanup": 1.358125000479049
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.323016+00:00",
+        "object_key": "data-ecology-probe-efee1744c4f8421197be1f8ebaf60dc7.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.4836669999785954,
+        "stage_ms": {
+          "write": 1.3174169998819707,
+          "read": 1.1579160000110278,
+          "integrity": 0.004958999852533452,
+          "cleanup": 1.096416000109457
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.334402+00:00",
+        "object_key": "data-ecology-probe-51830cccbc0f406f9b33993a7e6cc06f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.9023750003034365,
+        "stage_ms": {
+          "write": 1.5572920001432067,
+          "read": 1.336375000391854,
+          "integrity": 0.005041999429522548,
+          "cleanup": 1.118958000006387
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.345690+00:00",
+        "object_key": "data-ecology-probe-33b1329d0fa54b709fd19ff3c6258fb9.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.501500000107626,
+        "stage_ms": {
+          "write": 1.3001670004086918,
+          "read": 1.1928750000151922,
+          "integrity": 0.0050829994506784715,
+          "cleanup": 1.2576669996633427
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.357245+00:00",
+        "object_key": "data-ecology-probe-0f02d1b1f7f344c8b654d573f2281a16.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.4650410005051526,
+        "stage_ms": {
+          "write": 1.358833000267623,
+          "read": 1.0970839994115522,
+          "integrity": 0.005666000106430147,
+          "cleanup": 1.0806659993249923
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.368865+00:00",
+        "object_key": "data-ecology-probe-7c44e3389c574962811c1fbdea47b32a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.878124999369902,
+        "stage_ms": {
+          "write": 1.5937090001898468,
+          "read": 1.2747079999826383,
+          "integrity": 0.005750000127591193,
+          "cleanup": 1.1268339994785492
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.379692+00:00",
+        "object_key": "data-ecology-probe-4ae977ff6c2b45f5ae4210ae9c103e4f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.6999589999832097,
+        "stage_ms": {
+          "write": 1.4016659997651004,
+          "read": 1.2886250005976763,
+          "integrity": 0.005915999281569384,
+          "cleanup": 1.1614160002864082
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.391302+00:00",
+        "object_key": "data-ecology-probe-c50e1a90a89c42cc866e5de8d8f4c858.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": "HttpError",
+        "elapsed_ms": 2.3240000000441796,
+        "stage_ms": {
+          "write": 1.2580000002344605,
+          "read": 1.0554580003372394,
+          "integrity": 0.007167000148911029,
+          "cleanup": 1.0642080005709431
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.401873+00:00",
+        "object_key": "data-ecology-probe-e39598781a7e422c9b6cee9e0cbfd989.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.3761250004099566,
+        "stage_ms": {
+          "write": 1.3520410002456629,
+          "read": 1.0162079997826368,
+          "integrity": 0.004249999619787559,
+          "cleanup": 1.059250000253087
+        }
+      }
+    ]
+  },
+  {
+    "target": "disk-demo",
+    "size": 65536,
+    "calls": 198,
+    "summary": {
+      "attempts": 40,
+      "successes": 37,
+      "unavailable": 2,
+      "corrupt": 1,
+      "failed_stages": {
+        "write": 1,
+        "read": 1,
+        "integrity": 1
+      },
+      "cleanup_errors": 1,
+      "success_fraction": 0.925,
+      "wilson_95": [
+        0.8013576647568946,
+        0.9741639742254119
+      ],
+      "successful_p50_ms": 3.6174159995425725,
+      "successful_p95_ms": 4.018291000647878
+    },
+    "samples": [
+      {
+        "started_utc": "2026-12-15T17:58:16.407463+00:00",
+        "object_key": "data-ecology-probe-52a33bf469b9431d9aafb78e0155375e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.531458999532333,
+        "stage_ms": {
+          "write": 1.8210419993920368,
+          "read": 1.6715000001568114,
+          "integrity": 0.03579200074455002,
+          "cleanup": 0.7173750000220025
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.419608+00:00",
+        "object_key": "data-ecology-probe-3487737b310a4217bb77bdc33ce55ee0.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.553249999640684,
+        "stage_ms": {
+          "write": 1.8070420001095044,
+          "read": 1.7075420000765007,
+          "integrity": 0.03579100030037807,
+          "cleanup": 0.8462910000162083
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.431541+00:00",
+        "object_key": "data-ecology-probe-8c1f189730f44ef5907b674c5735110d.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.492625000035332,
+        "stage_ms": {
+          "write": 1.7019169999912265,
+          "read": 1.7522079997434048,
+          "integrity": 0.03587500032153912,
+          "cleanup": 0.7861670001148013
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.442901+00:00",
+        "object_key": "data-ecology-probe-39b44f01d26c431a9c4782471e9f8c4a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.1722920002721366,
+        "stage_ms": {
+          "write": 1.6252500008704374,
+          "read": 1.509000000623928,
+          "integrity": 0.03550000019458821,
+          "cleanup": 0.8347080001840368
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.454672+00:00",
+        "object_key": "data-ecology-probe-776ae297ab184010ad00a95d1f02d5a1.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.7275829999998678,
+        "stage_ms": {
+          "write": 1.893499999823689,
+          "read": 1.7977090001295437,
+          "integrity": 0.03366700002516154,
+          "cleanup": 0.766791999922134
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.467098+00:00",
+        "object_key": "data-ecology-probe-bc58ccf2daae45ecacef083d1566781d.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.5211670001444872,
+        "stage_ms": {
+          "write": 1.7774580001059803,
+          "read": 1.7045410004357109,
+          "integrity": 0.03616699996200623,
+          "cleanup": 0.7390829996438697
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.478369+00:00",
+        "object_key": "data-ecology-probe-1b3bab5e8a954f6fa4355f2293413dc8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.5309589993630652,
+        "stage_ms": {
+          "write": 1.732291000735131,
+          "read": 1.7602910002096905,
+          "integrity": 0.03587500032153912,
+          "cleanup": 0.9018339997055591
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.490398+00:00",
+        "object_key": "data-ecology-probe-eff5bed4045f4e6bb680e10a23859e64.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.2734169999457663,
+        "stage_ms": {
+          "write": 1.6724170000088634,
+          "read": 1.5630830002919538,
+          "integrity": 0.035583999306254555,
+          "cleanup": 0.7238750004034955
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.502270+00:00",
+        "object_key": "data-ecology-probe-8d94692d0b7c41cda4f2af010d1e11ba.bin",
+        "outcome": "unavailable",
+        "failed_stage": "write",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 1.705165999737801,
+        "stage_ms": {
+          "write": 1.6877500002010493,
+          "cleanup": 0.8294580002257135
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.512374+00:00",
+        "object_key": "data-ecology-probe-f42ac4cb7b34455593c975aac0483681.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.733499999725609,
+        "stage_ms": {
+          "write": 1.839708000261453,
+          "read": 1.8552499996076222,
+          "integrity": 0.03583300076570595,
+          "cleanup": 0.8923750001486042
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.524574+00:00",
+        "object_key": "data-ecology-probe-ff3dc25f225449e09fda7a25441dcffe.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.349374999743304,
+        "stage_ms": {
+          "write": 1.6901669996514102,
+          "read": 1.6207079997911933,
+          "integrity": 0.035582999771577306,
+          "cleanup": 0.7097919997249846
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.536574+00:00",
+        "object_key": "data-ecology-probe-f16f2c4fb6c04bed83d5c7e7140e8bdd.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.7380419998953585,
+        "stage_ms": {
+          "write": 1.9162499993399251,
+          "read": 1.780790999873716,
+          "integrity": 0.038500000300700776,
+          "cleanup": 0.8224169996537967
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.549111+00:00",
+        "object_key": "data-ecology-probe-4b07af02c9dd4a7aa4fa8d3af2074f78.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.830583000308252,
+        "stage_ms": {
+          "write": 1.9897919992217794,
+          "read": 1.7990839996855357,
+          "integrity": 0.03879199994116789,
+          "cleanup": 0.856624999869382
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.561428+00:00",
+        "object_key": "data-ecology-probe-968a865e2e5e4a7f94f6ac3c8c920450.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.513375000693486,
+        "stage_ms": {
+          "write": 1.7202499993800302,
+          "read": 1.7517910000606207,
+          "integrity": 0.03837500025838381,
+          "cleanup": 0.9132079994742526
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.573618+00:00",
+        "object_key": "data-ecology-probe-26a35da68d1843978fd1d7deb50725f8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.595541000322555,
+        "stage_ms": {
+          "write": 1.8686670000533923,
+          "read": 1.6862499996932456,
+          "integrity": 0.037957999666105025,
+          "cleanup": 0.7753330000923597
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.585941+00:00",
+        "object_key": "data-ecology-probe-b2e6d8dfe19740a28b4e613d0d4aea5b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.018291000647878,
+        "stage_ms": {
+          "write": 2.0241669999450096,
+          "read": 1.9445839998297743,
+          "integrity": 0.0462910002170247,
+          "cleanup": 0.8245420003731851
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.592488+00:00",
+        "object_key": "data-ecology-probe-5ee0e1f5294f41b2a4c84f125f13a86d.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.298667000308342,
+        "stage_ms": {
+          "write": 1.6424589994130656,
+          "read": 1.615541999854031,
+          "integrity": 0.038082999708421994,
+          "cleanup": 0.8523330006937613
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.604503+00:00",
+        "object_key": "data-ecology-probe-540238e7ac164e54978d73db4aab5307.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.6837919997196877,
+        "stage_ms": {
+          "write": 1.8540000000939472,
+          "read": 1.7892500000016298,
+          "integrity": 0.0380000001314329,
+          "cleanup": 0.8084170003712643
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.616923+00:00",
+        "object_key": "data-ecology-probe-11a5bbd607404e8d8f4269056f05fd40.bin",
+        "outcome": "unavailable",
+        "failed_stage": "read",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 3.996958000243467,
+        "stage_ms": {
+          "write": 2.193541999986337,
+          "read": 1.7830839997259318,
+          "cleanup": 0.8215420002670726
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.629086+00:00",
+        "object_key": "data-ecology-probe-d7f70774c3234adaba3f841267e22b73.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.010625000773871,
+        "stage_ms": {
+          "write": 1.97550000029878,
+          "read": 1.9934170004489715,
+          "integrity": 0.03870900036417879,
+          "cleanup": 0.9675000001152512
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.641718+00:00",
+        "object_key": "data-ecology-probe-75ac63a12a244cd59f37815e1929465f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.562541999599489,
+        "stage_ms": {
+          "write": 1.846500000283413,
+          "read": 1.6717500002414454,
+          "integrity": 0.04137499945500167,
+          "cleanup": 0.9041249995789258
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.653446+00:00",
+        "object_key": "data-ecology-probe-b850e5244b8642f9956e96c5c449f9a3.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.8789580003140145,
+        "stage_ms": {
+          "write": 2.0473750000746804,
+          "read": 1.7900829998325207,
+          "integrity": 0.038499999391206075,
+          "cleanup": 0.804624999545922
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.659886+00:00",
+        "object_key": "data-ecology-probe-e5959d117142480fb4525f89ca7bb9e2.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.2517499994355603,
+        "stage_ms": {
+          "write": 1.6428750004706671,
+          "read": 1.5684159998272662,
+          "integrity": 0.03804100015258882,
+          "cleanup": 0.8985419999589794
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.671864+00:00",
+        "object_key": "data-ecology-probe-1e7afeecb8fc4f0aa946233c29162fb8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.6335839995444985,
+        "stage_ms": {
+          "write": 1.8397079993519583,
+          "read": 1.7534999997224077,
+          "integrity": 0.037959000110276975,
+          "cleanup": 0.758791999942332
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.684038+00:00",
+        "object_key": "data-ecology-probe-23949ea4ed8946be9c88968fc5626780.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.791957999965234,
+        "stage_ms": {
+          "write": 1.906041000438563,
+          "read": 1.8416250004520407,
+          "integrity": 0.04150000040681334,
+          "cleanup": 0.8798750004643807
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.695984+00:00",
+        "object_key": "data-ecology-probe-fa7bfaa9c11a4aa697fbe551382ea3d5.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.574332999960461,
+        "stage_ms": {
+          "write": 1.6790409999885014,
+          "read": 1.8540840001151082,
+          "integrity": 0.038500000300700776,
+          "cleanup": 0.8685409993631765
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.708198+00:00",
+        "object_key": "data-ecology-probe-5e930ad7203b4d47b43e0bed8576e68e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.449332999480248,
+        "stage_ms": {
+          "write": 1.7380409999532276,
+          "read": 1.6705000007277704,
+          "integrity": 0.03812500017374987,
+          "cleanup": 0.7937499995023245
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.720232+00:00",
+        "object_key": "data-ecology-probe-4f44f4f0d9f546c6b64a601a9cf0f6ac.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.6854999998467974,
+        "stage_ms": {
+          "write": 2.0183750002615852,
+          "read": 1.6260000002148445,
+          "integrity": 0.0380000001314329,
+          "cleanup": 0.7962919999044971
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.732226+00:00",
+        "object_key": "data-ecology-probe-252d96153d6c4cb1b469b4c53a49c301.bin",
+        "outcome": "corrupt",
+        "failed_stage": "integrity",
+        "error_type": "sha256_mismatch",
+        "cleanup_error": null,
+        "elapsed_ms": 4.187249999631604,
+        "stage_ms": {
+          "write": 2.1675420002793544,
+          "read": 1.9741669993891264,
+          "integrity": 0.04212499970890349,
+          "cleanup": 0.9260420001737657
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.739383+00:00",
+        "object_key": "data-ecology-probe-f3d6b71d17ea44ea8a67d8f36332b46e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.539082999850507,
+        "stage_ms": {
+          "write": 1.6962499994406244,
+          "read": 1.80216599983396,
+          "integrity": 0.038208000660233665,
+          "cleanup": 0.8527919999323785
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.751628+00:00",
+        "object_key": "data-ecology-probe-26632741de1743d6ac7cfa5991aced1a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.825249999863445,
+        "stage_ms": {
+          "write": 2.0411670002431492,
+          "read": 1.7427089996999712,
+          "integrity": 0.03812500017374987,
+          "cleanup": 0.8282910002890276
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.763779+00:00",
+        "object_key": "data-ecology-probe-b781aac743884ca3836a564759ec1417.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.8290419997792924,
+        "stage_ms": {
+          "write": 1.863082999989274,
+          "read": 1.9247500003984896,
+          "integrity": 0.038625000343017746,
+          "cleanup": 0.9142500002781162
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.776162+00:00",
+        "object_key": "data-ecology-probe-7b28f98dfd5d4d119e92cc8b01159a5c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.472415999567602,
+        "stage_ms": {
+          "write": 1.7625410000619013,
+          "read": 1.668459000029543,
+          "integrity": 0.038624999433523044,
+          "cleanup": 0.847959000566334
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.788439+00:00",
+        "object_key": "data-ecology-probe-2f8acc581c094757b32516b0137adcad.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.696124999805761,
+        "stage_ms": {
+          "write": 1.9169170000168378,
+          "read": 1.7382920004820335,
+          "integrity": 0.03829100023722276,
+          "cleanup": 0.7972920002430328
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.800719+00:00",
+        "object_key": "data-ecology-probe-adc9fcb3eed64a6a8babfebc12b9286b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.126166999412817,
+        "stage_ms": {
+          "write": 2.1612079999613343,
+          "read": 1.923167000313697,
+          "integrity": 0.03883299996232381,
+          "cleanup": 0.8559999996577972
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.812991+00:00",
+        "object_key": "data-ecology-probe-5204aab5e06e49958f0e300d057e4781.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.94437500017375,
+        "stage_ms": {
+          "write": 1.9214590001865872,
+          "read": 1.981584000532166,
+          "integrity": 0.03841600027953973,
+          "cleanup": 0.9381250001752051
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.825478+00:00",
+        "object_key": "data-ecology-probe-907aca68819d4f4a8844670f2a73e9a6.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.462708000370185,
+        "stage_ms": {
+          "write": 1.741875000334403,
+          "read": 1.6797500002212473,
+          "integrity": 0.03829200068139471,
+          "cleanup": 0.8437500000582077
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.837565+00:00",
+        "object_key": "data-ecology-probe-51d50656ed4442cc810a5744af9b9de8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.6174159995425725,
+        "stage_ms": {
+          "write": 1.809041000342404,
+          "read": 1.7674999999144347,
+          "integrity": 0.0379999992219382,
+          "cleanup": 0.8327909999934491
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.849510+00:00",
+        "object_key": "data-ecology-probe-d681d67ecc87488cbc49fc0b5d99b45a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": "HttpError",
+        "elapsed_ms": 3.85408300007839,
+        "stage_ms": {
+          "write": 1.9621670007836656,
+          "read": 1.8505839998397278,
+          "integrity": 0.03845900027954485,
+          "cleanup": 0.9011249994728132
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.861486+00:00",
+        "object_key": "data-ecology-probe-dd912f3896b54500bc5c7d355a54a111.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.6782090000997414,
+        "stage_ms": {
+          "write": 1.8349160000070697,
+          "read": 1.8019579993051593,
+          "integrity": 0.038499999391206075,
+          "cleanup": 0.9435829997528344
+        }
+      }
+    ]
+  },
+  {
+    "target": "s3-demo",
+    "size": 65536,
+    "calls": 119,
+    "summary": {
+      "attempts": 40,
+      "successes": 37,
+      "unavailable": 2,
+      "corrupt": 1,
+      "failed_stages": {
+        "write": 1,
+        "read": 1,
+        "integrity": 1
+      },
+      "cleanup_errors": 1,
+      "success_fraction": 0.925,
+      "wilson_95": [
+        0.8013576647568946,
+        0.9741639742254119
+      ],
+      "successful_p50_ms": 2.511707999474311,
+      "successful_p95_ms": 3.0231669998102007
+    },
+    "samples": [
+      {
+        "started_utc": "2026-12-15T17:58:16.873931+00:00",
+        "object_key": "data-ecology-probe-0d741ec93c934f3bb977a26718206a6d.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.38387499939563,
+        "stage_ms": {
+          "write": 1.3123340004312922,
+          "read": 1.0308330001862487,
+          "integrity": 0.0380000001314329,
+          "cleanup": 0.923334000617615
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.879007+00:00",
+        "object_key": "data-ecology-probe-c0ecf7c8980e4b1b9b16c42ce0b2c77f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.1103339995534043,
+        "stage_ms": {
+          "write": 0.9921249993567471,
+          "read": 1.0774579995995737,
+          "integrity": 0.0380000001314329,
+          "cleanup": 1.0047089999716263
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.889780+00:00",
+        "object_key": "data-ecology-probe-d8750cc012b94169ad60e05f0c33e43a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.192292000472662,
+        "stage_ms": {
+          "write": 1.0959999999613501,
+          "read": 1.0564590002104524,
+          "integrity": 0.03741699947568122,
+          "cleanup": 0.854833000630606
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.893868+00:00",
+        "object_key": "data-ecology-probe-181caae9c2884256805750430f8bcf4c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 1.8019159997493261,
+        "stage_ms": {
+          "write": 0.9000420004667831,
+          "read": 0.8617499997853884,
+          "integrity": 0.037707999581471086,
+          "cleanup": 0.8255830007328768
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.904559+00:00",
+        "object_key": "data-ecology-probe-adfff55d78e24e928aae7bfe6886ec87.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.2662080000372953,
+        "stage_ms": {
+          "write": 1.2026670001432649,
+          "read": 1.0185419996560086,
+          "integrity": 0.04233299932820955,
+          "cleanup": 0.9066669999810983
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.915091+00:00",
+        "object_key": "data-ecology-probe-e0d02f1f8a83469c803cbec143df8eb8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.424250000331085,
+        "stage_ms": {
+          "write": 1.2002089997622534,
+          "read": 1.180084000225179,
+          "integrity": 0.040750000152911525,
+          "cleanup": 1.053291999596695
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.926050+00:00",
+        "object_key": "data-ecology-probe-e4b4fc38f99943a698719f77ae69b40e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.1824579998792615,
+        "stage_ms": {
+          "write": 1.1084580000897404,
+          "read": 1.0304170000381419,
+          "integrity": 0.04083300063939532,
+          "cleanup": 0.9719999998196727
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.931135+00:00",
+        "object_key": "data-ecology-probe-319f1428e8594d0ca55249901eb3f1e9.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.282749999722,
+        "stage_ms": {
+          "write": 1.141374999861,
+          "read": 1.097708999623137,
+          "integrity": 0.040750000152911525,
+          "cleanup": 1.0129590000360622
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.941038+00:00",
+        "object_key": "data-ecology-probe-95143e5da10f43be8913232d7be8f156.bin",
+        "outcome": "unavailable",
+        "failed_stage": "write",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 1.1073340001530596,
+        "stage_ms": {
+          "write": 1.0860000002139714,
+          "cleanup": 0.939042000027257
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.950159+00:00",
+        "object_key": "data-ecology-probe-aae8a15add4148a4a4ca7474a1176c1f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.2020840006007347,
+        "stage_ms": {
+          "write": 1.1005000005752663,
+          "read": 1.0577499997452833,
+          "integrity": 0.04108299981453456,
+          "cleanup": 0.9820839995882125
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.959524+00:00",
+        "object_key": "data-ecology-probe-320c40868ccd44a7936522411d1cf096.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.096958000038285,
+        "stage_ms": {
+          "write": 1.0917080007857294,
+          "read": 0.9620830005587777,
+          "integrity": 0.04037500002596062,
+          "cleanup": 0.8876659994712099
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.969478+00:00",
+        "object_key": "data-ecology-probe-76c4cab9d0b84f2594c2e23ded154874.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.35129200063966,
+        "stage_ms": {
+          "write": 1.2002920002487372,
+          "read": 1.1072909992435598,
+          "integrity": 0.04083299972990062,
+          "cleanup": 1.0626670000419836
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.980880+00:00",
+        "object_key": "data-ecology-probe-ca7f97e0da884ad2b902cd4de86236f2.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.608709000014642,
+        "stage_ms": {
+          "write": 1.323957999375125,
+          "read": 1.216167000166024,
+          "integrity": 0.0653749993944075,
+          "cleanup": 1.0753329997896799
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:16.992009+00:00",
+        "object_key": "data-ecology-probe-452e0077b00e4712b8600f21fbab6403.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.013082999837934,
+        "stage_ms": {
+          "write": 1.0051250001197332,
+          "read": 0.9717499997350387,
+          "integrity": 0.0335000004270114,
+          "cleanup": 0.8594170003561885
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.002791+00:00",
+        "object_key": "data-ecology-probe-befdd44ee16540d19b0ecd04fa799363.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.675042000191752,
+        "stage_ms": {
+          "write": 1.448625000193715,
+          "read": 1.1767079995479435,
+          "integrity": 0.046041000132390764,
+          "cleanup": 1.0639160000209813
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.014027+00:00",
+        "object_key": "data-ecology-probe-49fe93639c49434290cb3d07b7bab226.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.5359999999636784,
+        "stage_ms": {
+          "write": 1.2787499999831198,
+          "read": 1.208708000376646,
+          "integrity": 0.04549999994196696,
+          "cleanup": 1.172749999568623
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.024531+00:00",
+        "object_key": "data-ecology-probe-bd377d80cbdc4827b7e67c76e5148cc7.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.4137500004144385,
+        "stage_ms": {
+          "write": 1.201832999868202,
+          "read": 1.1624580001807772,
+          "integrity": 0.04604199966706801,
+          "cleanup": 0.9783340001376928
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.035111+00:00",
+        "object_key": "data-ecology-probe-5d7538ab0b914956aff8b883aebc1abf.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.7002079996236716,
+        "stage_ms": {
+          "write": 1.435125000170956,
+          "read": 1.2152500003139721,
+          "integrity": 0.046333000682352576,
+          "cleanup": 1.0465420000400627
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.045698+00:00",
+        "object_key": "data-ecology-probe-5bf02004e8564afaaf8edc5309cbc5ba.bin",
+        "outcome": "unavailable",
+        "failed_stage": "read",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 2.3802079995220993,
+        "stage_ms": {
+          "write": 1.261790999706136,
+          "read": 1.0922920000666636,
+          "cleanup": 1.0266250001222943
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.050538+00:00",
+        "object_key": "data-ecology-probe-8ee2a1aa2c0343bfa621b8c261ed5fbc.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.6073750004798057,
+        "stage_ms": {
+          "write": 1.3202499994804384,
+          "read": 1.2371250004434842,
+          "integrity": 0.046041000132390764,
+          "cleanup": 1.112791999730689
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.060998+00:00",
+        "object_key": "data-ecology-probe-8a9c759162e24d0f8065581d8a3633ad.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.509750000172062,
+        "stage_ms": {
+          "write": 1.2561670000650338,
+          "read": 1.2042090002069017,
+          "integrity": 0.046209000174712855,
+          "cleanup": 1.1370420006642235
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.071372+00:00",
+        "object_key": "data-ecology-probe-cbc563b28a2d49d9b840bca450e9e59b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.6430830002937,
+        "stage_ms": {
+          "write": 1.30854199960595,
+          "read": 1.2822909993701614,
+          "integrity": 0.0490830007038312,
+          "cleanup": 1.148667000052228
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.081746+00:00",
+        "object_key": "data-ecology-probe-c62247c62a2d4b32a711807188481f27.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.7060840002377518,
+        "stage_ms": {
+          "write": 1.3331250002011075,
+          "read": 1.31404100011423,
+          "integrity": 0.05479199990077177,
+          "cleanup": 1.1372080007276963
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.092087+00:00",
+        "object_key": "data-ecology-probe-602d06c83c3345d8b5b558df33a5a1e5.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.4371660001634154,
+        "stage_ms": {
+          "write": 1.2122499992983649,
+          "read": 1.1758749997170526,
+          "integrity": 0.04600000011123484,
+          "cleanup": 1.0472920002939645
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.102548+00:00",
+        "object_key": "data-ecology-probe-f64957102e784a83af7cfa0e59a3d7a5.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.0231669998102007,
+        "stage_ms": {
+          "write": 1.482082999245904,
+          "read": 1.4753749992451048,
+          "integrity": 0.06199999916134402,
+          "cleanup": 1.262374999896565
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.113939+00:00",
+        "object_key": "data-ecology-probe-28dd08a759474489ac3dcd7ddd6400ad.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.1085829996300163,
+        "stage_ms": {
+          "write": 1.6322090004905476,
+          "read": 1.4260409998314572,
+          "integrity": 0.046875000407453626,
+          "cleanup": 1.2009590000161552
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.124686+00:00",
+        "object_key": "data-ecology-probe-638f3ba562374b2fbc92fc8a14033cfc.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.502000000276894,
+        "stage_ms": {
+          "write": 1.3052920003246982,
+          "read": 1.1520839998411248,
+          "integrity": 0.04145799994148547,
+          "cleanup": 0.9421249997103587
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.135726+00:00",
+        "object_key": "data-ecology-probe-937a6981ede149a6be29bb818e053143.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.702542000406538,
+        "stage_ms": {
+          "write": 1.3580419999925653,
+          "read": 1.2973329994565574,
+          "integrity": 0.044207999962964095,
+          "cleanup": 1.0470409997651586
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.146824+00:00",
+        "object_key": "data-ecology-probe-ef40be67bedd494191ab743a27d65bfc.bin",
+        "outcome": "corrupt",
+        "failed_stage": "integrity",
+        "error_type": "sha256_mismatch",
+        "cleanup_error": null,
+        "elapsed_ms": 2.2657079998680274,
+        "stage_ms": {
+          "write": 1.1583340001379838,
+          "read": 1.0633330002747243,
+          "integrity": 0.0407090001317556,
+          "cleanup": 1.0918749994743848
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.157704+00:00",
+        "object_key": "data-ecology-probe-0d4a22e72d924793ae2ebe8b151f38b3.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.2628750002695597,
+        "stage_ms": {
+          "write": 1.1672920009004883,
+          "read": 1.0521250005695038,
+          "integrity": 0.04066600013175048,
+          "cleanup": 0.9342080002170405
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.168897+00:00",
+        "object_key": "data-ecology-probe-0efa2d09aab049fca3e431a0fd0e5abb.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.7919579997615074,
+        "stage_ms": {
+          "write": 1.4681669999845326,
+          "read": 1.2746249994961545,
+          "integrity": 0.04545800038613379,
+          "cleanup": 1.1090420002801693
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.180027+00:00",
+        "object_key": "data-ecology-probe-4edd2804d4e34bb09ce09853fe2af149.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.6171669996983837,
+        "stage_ms": {
+          "write": 1.3811250000799191,
+          "read": 1.187124999887601,
+          "integrity": 0.04562499998428393,
+          "cleanup": 0.984207999863429
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.191855+00:00",
+        "object_key": "data-ecology-probe-8fa776f63eb84aeea1abc8cf862428c2.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.575583000179904,
+        "stage_ms": {
+          "write": 1.3342500005819602,
+          "read": 1.1922920002689352,
+          "integrity": 0.0457500000266009,
+          "cleanup": 1.0359999996580882
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.203274+00:00",
+        "object_key": "data-ecology-probe-3bf387c6e0f944c0b06babe2f584791e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.9947499997433624,
+        "stage_ms": {
+          "write": 1.5886249993855017,
+          "read": 1.3570410001193522,
+          "integrity": 0.045666999540117104,
+          "cleanup": 1.1732080001820577
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.208956+00:00",
+        "object_key": "data-ecology-probe-3e749d8a83934c18912f32c4f78f2c83.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.396333999968192,
+        "stage_ms": {
+          "write": 1.1919579992536455,
+          "read": 1.127249999626656,
+          "integrity": 0.07424999967042822,
+          "cleanup": 1.0158750001210137
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.222750+00:00",
+        "object_key": "data-ecology-probe-f3ce43fe4f104de8beb6364279f9b312.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.7238749999014544,
+        "stage_ms": {
+          "write": 1.5278750006473274,
+          "read": 1.1517080001794966,
+          "integrity": 0.04104100025870139,
+          "cleanup": 1.0415409997222014
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.233920+00:00",
+        "object_key": "data-ecology-probe-3c1a4660a62947559c7d10b53dbe7ddf.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.5825829998211702,
+        "stage_ms": {
+          "write": 1.3360419998207362,
+          "read": 1.2021250004181638,
+          "integrity": 0.041541999962646514,
+          "cleanup": 1.0029579998445115
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.245644+00:00",
+        "object_key": "data-ecology-probe-6fb2e6d4e49b422f98439214b547fd88.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.9565000004367903,
+        "stage_ms": {
+          "write": 1.5308749998439453,
+          "read": 1.3810000000376021,
+          "integrity": 0.04149999949731864,
+          "cleanup": 1.224374999765132
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.258032+00:00",
+        "object_key": "data-ecology-probe-017d8ace79874580be4e9489bcadcceb.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": "HttpError",
+        "elapsed_ms": 2.511707999474311,
+        "stage_ms": {
+          "write": 1.2651669994738768,
+          "read": 1.1961670006712666,
+          "integrity": 0.04708300002675969,
+          "cleanup": 1.165332999335078
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.269591+00:00",
+        "object_key": "data-ecology-probe-f39afbd4265a41f8acb0166022979635.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 2.7243750000707223,
+        "stage_ms": {
+          "write": 1.4774999999644933,
+          "read": 1.202583999656781,
+          "integrity": 0.0407919997087447,
+          "cleanup": 1.0055829998236732
+        }
+      }
+    ]
+  },
+  {
+    "target": "disk-demo",
+    "size": 1048576,
+    "calls": 198,
+    "summary": {
+      "attempts": 40,
+      "successes": 37,
+      "unavailable": 2,
+      "corrupt": 1,
+      "failed_stages": {
+        "write": 1,
+        "read": 1,
+        "integrity": 1
+      },
+      "cleanup_errors": 1,
+      "success_fraction": 0.925,
+      "wilson_95": [
+        0.8013576647568946,
+        0.9741639742254119
+      ],
+      "successful_p50_ms": 5.227082999226695,
+      "successful_p95_ms": 7.09654100046464
+    },
+    "samples": [
+      {
+        "started_utc": "2026-12-15T17:58:17.281120+00:00",
+        "object_key": "data-ecology-probe-17e0bedf36f942098ce82650daa34562.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 7.09654100046464,
+        "stage_ms": {
+          "write": 3.0924579996280954,
+          "read": 3.3476250000603613,
+          "integrity": 0.651875000585278,
+          "cleanup": 0.9893340002236073
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.298005+00:00",
+        "object_key": "data-ecology-probe-7d1d3a3251114b059b262aebad8d1877.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 6.708291999530047,
+        "stage_ms": {
+          "write": 2.999165999426623,
+          "read": 3.064792000259331,
+          "integrity": 0.6287500000325963,
+          "cleanup": 0.9661670001150924
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.314676+00:00",
+        "object_key": "data-ecology-probe-d3b9dd2399e941c08ecf05b72909bf10.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 15.240292000271438,
+        "stage_ms": {
+          "write": 7.429042000694608,
+          "read": 7.083667000188143,
+          "integrity": 0.7230419996631099,
+          "cleanup": 2.3485419997086865
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.340706+00:00",
+        "object_key": "data-ecology-probe-61b4d90434284f4f8abc2d1a77eb3338.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 6.230082999536535,
+        "stage_ms": {
+          "write": 2.463124999849242,
+          "read": 3.0825000003460445,
+          "integrity": 0.6802499992772937,
+          "cleanup": 1.007374999971944
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.356889+00:00",
+        "object_key": "data-ecology-probe-96e04c8e9b014e62a6a038f2ba97ccfa.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.979417000162357,
+        "stage_ms": {
+          "write": 2.5219999997716513,
+          "read": 2.88383299994166,
+          "integrity": 0.570584000342933,
+          "cleanup": 0.8637500004624599
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.372581+00:00",
+        "object_key": "data-ecology-probe-ec7accba30004af5b7b010e8f252243f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.829665999954159,
+        "stage_ms": {
+          "write": 2.621333999741182,
+          "read": 2.621999999973923,
+          "integrity": 0.5830000000059954,
+          "cleanup": 2.6802499996847473
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.389844+00:00",
+        "object_key": "data-ecology-probe-36ec3852fc89480dabd9b8e5284c50f5.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.533124999601569,
+        "stage_ms": {
+          "write": 2.4878330004867166,
+          "read": 2.508292000129586,
+          "integrity": 0.5340830002751318,
+          "cleanup": 0.7767500001136796
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.404684+00:00",
+        "object_key": "data-ecology-probe-b379de044944479a96cd86a8b83fb65f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.69804099995963,
+        "stage_ms": {
+          "write": 2.517916999750014,
+          "read": 2.606625000225904,
+          "integrity": 0.5707089994757553,
+          "cleanup": 0.8055409998632967
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.413711+00:00",
+        "object_key": "data-ecology-probe-4410a171fa5647deb12ea100aa70e783.bin",
+        "outcome": "unavailable",
+        "failed_stage": "write",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 2.509957999791368,
+        "stage_ms": {
+          "write": 2.4908750001486624,
+          "cleanup": 0.8937910006352467
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.424827+00:00",
+        "object_key": "data-ecology-probe-8755ba5c31c3444d8b4805870ae31e67.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.652082999200502,
+        "stage_ms": {
+          "write": 1.772415999766963,
+          "read": 2.343832999940787,
+          "integrity": 0.532957999894279,
+          "cleanup": 0.8535420001862803
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.438793+00:00",
+        "object_key": "data-ecology-probe-790d17772eef45068cf2743f714c6c89.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.116874999657739,
+        "stage_ms": {
+          "write": 2.3791249996065744,
+          "read": 2.2341659996527596,
+          "integrity": 0.5013749996578554,
+          "cleanup": 0.6792499998482526
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.452984+00:00",
+        "object_key": "data-ecology-probe-caca3e6e877e49249701f944aa7655bc.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.658041999595298,
+        "stage_ms": {
+          "write": 2.659417000359099,
+          "read": 2.471415999934834,
+          "integrity": 0.5242500001259032,
+          "cleanup": 0.6932920005056076
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.467898+00:00",
+        "object_key": "data-ecology-probe-6f898f13ff224cdeaeaa7cd7212de962.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.435167000541696,
+        "stage_ms": {
+          "write": 2.485916000296129,
+          "read": 2.442083999994793,
+          "integrity": 0.5047089998697629,
+          "cleanup": 0.8294999997815466
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.482570+00:00",
+        "object_key": "data-ecology-probe-ad65e15b1c1e49eaa7cc5fb71e42b80e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.259916999420966,
+        "stage_ms": {
+          "write": 2.216166999460256,
+          "read": 2.5114170002780156,
+          "integrity": 0.5297090001477045,
+          "cleanup": 0.7458339996446739
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.496191+00:00",
+        "object_key": "data-ecology-probe-b8826d6fc3a545d0a553073b6ed71e09.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.505000000084692,
+        "stage_ms": {
+          "write": 2.3936669995237025,
+          "read": 2.606416000162426,
+          "integrity": 0.5023749999963911,
+          "cleanup": 0.780708000093
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.509981+00:00",
+        "object_key": "data-ecology-probe-d919ed2a2868434295e1208a87a43fd5.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.562041999633948,
+        "stage_ms": {
+          "write": 1.795791999938956,
+          "read": 2.2250420006457716,
+          "integrity": 0.5382919998737634,
+          "cleanup": 0.83225000071252
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.523840+00:00",
+        "object_key": "data-ecology-probe-f1418f256ef54bc0b60430301094eab2.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.657666000639438,
+        "stage_ms": {
+          "write": 1.9401250001465087,
+          "read": 2.2129580002001603,
+          "integrity": 0.5019159998482792,
+          "cleanup": 0.7551670005341293
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.537769+00:00",
+        "object_key": "data-ecology-probe-035176c4b1894529a4e7a99a745f0481.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.2385830003913725,
+        "stage_ms": {
+          "write": 2.3322919996644487,
+          "read": 2.3857500000303844,
+          "integrity": 0.5180419993848773,
+          "cleanup": 0.6737499998052954
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.552365+00:00",
+        "object_key": "data-ecology-probe-8043f0b6434241a5bb12e518af08c9c0.bin",
+        "outcome": "unavailable",
+        "failed_stage": "read",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 3.959083000154351,
+        "stage_ms": {
+          "write": 2.4009580001802533,
+          "read": 1.5408750005008187,
+          "cleanup": 0.789583999903698
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.564813+00:00",
+        "object_key": "data-ecology-probe-7f0e20b19302432a9020d89f42b50252.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.575249999310472,
+        "stage_ms": {
+          "write": 2.568957999756094,
+          "read": 2.501916000255733,
+          "integrity": 0.5017499997848063,
+          "cleanup": 0.803750000159198
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.579037+00:00",
+        "object_key": "data-ecology-probe-bd528609e4924dbcaee650eb5a81f7bb.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.364374999771826,
+        "stage_ms": {
+          "write": 2.4237500001618173,
+          "read": 2.3992090000319877,
+          "integrity": 0.5383749994507525,
+          "cleanup": 0.789249999797903
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.592724+00:00",
+        "object_key": "data-ecology-probe-746c409507f94ea3aaf1c155db5b2074.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.4365409994497895,
+        "stage_ms": {
+          "write": 1.7631660002734861,
+          "read": 2.1682500000679283,
+          "integrity": 0.5025000000387081,
+          "cleanup": 0.7874579996496323
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.600864+00:00",
+        "object_key": "data-ecology-probe-8ae3d994dd1e449fa1024c00177d099a.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.035874999521184,
+        "stage_ms": {
+          "write": 2.2505830002046423,
+          "read": 2.289750000272761,
+          "integrity": 0.4931249995934195,
+          "cleanup": 0.7498750001104781
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.614008+00:00",
+        "object_key": "data-ecology-probe-46fd68c3fc0a4683b0fb85051e15ad19.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.006417000004149,
+        "stage_ms": {
+          "write": 1.9349169997440185,
+          "read": 2.545000000282016,
+          "integrity": 0.5238749999989523,
+          "cleanup": 0.7589999995616381
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.627144+00:00",
+        "object_key": "data-ecology-probe-b047bcbd9d5d4266a3d5a185222ca410.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.396749999614258,
+        "stage_ms": {
+          "write": 1.7465840001023025,
+          "read": 2.104041999700712,
+          "integrity": 0.5439169999590376,
+          "cleanup": 0.7141670002965839
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.640594+00:00",
+        "object_key": "data-ecology-probe-d426383b8296499ea6449cc6d9f7113c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.273333999663009,
+        "stage_ms": {
+          "write": 1.7377499998474377,
+          "read": 2.0314160001362325,
+          "integrity": 0.5019999998694402,
+          "cleanup": 0.7354999997915002
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.653585+00:00",
+        "object_key": "data-ecology-probe-884f3acf73e94d598349c36d2b303a5c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.182750000130909,
+        "stage_ms": {
+          "write": 2.3159580005085445,
+          "read": 2.357833000132814,
+          "integrity": 0.5065830000603455,
+          "cleanup": 0.677749999340449
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.661282+00:00",
+        "object_key": "data-ecology-probe-549cbd2ab95e497b91ec229f2a92cadd.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.3017919997510035,
+        "stage_ms": {
+          "write": 1.5920839996397262,
+          "read": 2.2490419996756827,
+          "integrity": 0.458292000075744,
+          "cleanup": 0.7853340002839104
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.674582+00:00",
+        "object_key": "data-ecology-probe-a0ff4617235d497f859595326cdf4cb0.bin",
+        "outcome": "corrupt",
+        "failed_stage": "integrity",
+        "error_type": "sha256_mismatch",
+        "cleanup_error": null,
+        "elapsed_ms": 4.141541000535653,
+        "stage_ms": {
+          "write": 1.6592499996477272,
+          "read": 2.0035420002386672,
+          "integrity": 0.4763749993799138,
+          "cleanup": 0.6269169998631696
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.687951+00:00",
+        "object_key": "data-ecology-probe-af5745cd9fe44b0b9bd572129fb2735b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.057250000390923,
+        "stage_ms": {
+          "write": 2.3471670001526945,
+          "read": 2.231125000434986,
+          "integrity": 0.47654199988755863,
+          "cleanup": 0.6594589995074784
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.701833+00:00",
+        "object_key": "data-ecology-probe-f0411b77e4a644b79f0d87189f9b607d.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.227082999226695,
+        "stage_ms": {
+          "write": 2.3615830004928284,
+          "read": 2.3838750003051246,
+          "integrity": 0.47941699995135423,
+          "cleanup": 0.7451659994330839
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.716050+00:00",
+        "object_key": "data-ecology-probe-07c44f558d4845de9ca307510aa3a39f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.4738339995310525,
+        "stage_ms": {
+          "write": 2.5021670007845387,
+          "read": 2.4316250000993023,
+          "integrity": 0.5377080005928292,
+          "cleanup": 0.789708999946015
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.730582+00:00",
+        "object_key": "data-ecology-probe-e8783a440a594652bf6f7aa8e7abc8d8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.4938330004006275,
+        "stage_ms": {
+          "write": 2.487124999788648,
+          "read": 2.501082999515347,
+          "integrity": 0.5028329997003311,
+          "cleanup": 0.7778340004733764
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.744199+00:00",
+        "object_key": "data-ecology-probe-09ff575853544b69b28503323e5bb285.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.124833000081708,
+        "stage_ms": {
+          "write": 1.9788330000665155,
+          "read": 2.637749999848893,
+          "integrity": 0.5058330007159384,
+          "cleanup": 0.7627909999428084
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.757715+00:00",
+        "object_key": "data-ecology-probe-ca7d9c0aae6f487a87f00b30d3907505.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.288208000616578,
+        "stage_ms": {
+          "write": 1.7250000000785803,
+          "read": 2.0845830003963783,
+          "integrity": 0.4763750002894085,
+          "cleanup": 0.6714999999530846
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.771145+00:00",
+        "object_key": "data-ecology-probe-044784b624f249fdaedb3af763029349.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.270083000141312,
+        "stage_ms": {
+          "write": 2.3615420004716725,
+          "read": 2.4040410007728497,
+          "integrity": 0.502292000419402,
+          "cleanup": 0.661666999803856
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.778703+00:00",
+        "object_key": "data-ecology-probe-27e9da4a40f4459ea21d48454bad3197.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.105708000883169,
+        "stage_ms": {
+          "write": 2.258541000628611,
+          "read": 2.356292000513349,
+          "integrity": 0.48854099986783694,
+          "cleanup": 0.7481669999833684
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.792085+00:00",
+        "object_key": "data-ecology-probe-05c3928cc47042c5b3b96dbdba6c4ea6.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.140000000006694,
+        "stage_ms": {
+          "write": 1.659292000113055,
+          "read": 2.0010420003018226,
+          "integrity": 0.47733300016261637,
+          "cleanup": 0.8133749997796258
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.805409+00:00",
+        "object_key": "data-ecology-probe-ec7532332c284ea8a7e2cc6c6428ae34.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": "HttpError",
+        "elapsed_ms": 4.823915999622841,
+        "stage_ms": {
+          "write": 2.125292000528134,
+          "read": 2.216875000158325,
+          "integrity": 0.4798339996341383,
+          "cleanup": 0.728500000150234
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.818467+00:00",
+        "object_key": "data-ecology-probe-5e50718100d84fa6a11105ef94f994cc.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.959583000527346,
+        "stage_ms": {
+          "write": 2.2709579998263507,
+          "read": 2.2100840005805367,
+          "integrity": 0.4763750002894085,
+          "cleanup": 0.7087499998306157
+        }
+      }
+    ]
+  },
+  {
+    "target": "s3-demo",
+    "size": 1048576,
+    "calls": 119,
+    "summary": {
+      "attempts": 40,
+      "successes": 37,
+      "unavailable": 2,
+      "corrupt": 1,
+      "failed_stages": {
+        "write": 1,
+        "read": 1,
+        "integrity": 1
+      },
+      "cleanup_errors": 1,
+      "success_fraction": 0.925,
+      "wilson_95": [
+        0.8013576647568946,
+        0.9741639742254119
+      ],
+      "successful_p50_ms": 4.501458999584429,
+      "successful_p95_ms": 5.135999999765772
+    },
+    "samples": [
+      {
+        "started_utc": "2026-12-15T17:58:17.831706+00:00",
+        "object_key": "data-ecology-probe-378216b4028442ceb16e1e4644e4aa78.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.784999999879801,
+        "stage_ms": {
+          "write": 1.6803339995021815,
+          "read": 1.622624999981781,
+          "integrity": 0.47945799997251015,
+          "cleanup": 0.8437090000370517
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.844030+00:00",
+        "object_key": "data-ecology-probe-f1cf4ea53af74d3d80469001bd1ad776.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.200459000458068,
+        "stage_ms": {
+          "write": 2.065916999526962,
+          "read": 1.6315000002578017,
+          "integrity": 0.5009590004192432,
+          "cleanup": 0.7868749999033753
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.856919+00:00",
+        "object_key": "data-ecology-probe-966efea5974e4fdd9ff2e81ff14a4b42.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.057584000292991,
+        "stage_ms": {
+          "write": 1.9584169995141565,
+          "read": 1.6191250006158953,
+          "integrity": 0.47766700026841136,
+          "cleanup": 0.7634579997102264
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.869766+00:00",
+        "object_key": "data-ecology-probe-0c70c6fe152d4d23bdddafba250fe4b9.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.161666000072728,
+        "stage_ms": {
+          "write": 1.9698329997481778,
+          "read": 1.6873750000740984,
+          "integrity": 0.502083000355924,
+          "cleanup": 0.9342499997728737
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.882626+00:00",
+        "object_key": "data-ecology-probe-844b0548075242b1930bbc09ffd9af6c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.442333000042709,
+        "stage_ms": {
+          "write": 1.9943340003010235,
+          "read": 1.944125000591157,
+          "integrity": 0.5016249997424893,
+          "cleanup": 0.9679589993538684
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.895708+00:00",
+        "object_key": "data-ecology-probe-631144be2e4746e4855cfc80678cb5af.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.666000000725035,
+        "stage_ms": {
+          "write": 2.1767919997728313,
+          "read": 1.9849170002999017,
+          "integrity": 0.5013749996578554,
+          "cleanup": 0.9417909996045637
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.909345+00:00",
+        "object_key": "data-ecology-probe-67b0036fcdf443de9ec21d6f15a06bf9.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.227333000017097,
+        "stage_ms": {
+          "write": 2.0200829994792002,
+          "read": 1.7008750000968575,
+          "integrity": 0.5042500006311457,
+          "cleanup": 0.811500000054366
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.922549+00:00",
+        "object_key": "data-ecology-probe-313644bc046844d5884133dc81f8f941.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.207834000226285,
+        "stage_ms": {
+          "write": 2.0925830003761803,
+          "read": 1.6894999998839921,
+          "integrity": 0.42349999966972973,
+          "cleanup": 0.788457999988168
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.935744+00:00",
+        "object_key": "data-ecology-probe-7657d2712ab24788a3ec3cca34247b4f.bin",
+        "outcome": "unavailable",
+        "failed_stage": "write",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 2.058375000160595,
+        "stage_ms": {
+          "write": 2.0390829995449167,
+          "cleanup": 0.8900829998310655
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.946439+00:00",
+        "object_key": "data-ecology-probe-2e3d558a79314942b3ecfc7efd482901.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.46429099974921,
+        "stage_ms": {
+          "write": 2.16424999962328,
+          "read": 1.7636249995121034,
+          "integrity": 0.5339169993021642,
+          "cleanup": 0.81854200016096
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.959729+00:00",
+        "object_key": "data-ecology-probe-96435b68e38d4261a5ecd24199659212.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.4434999999793945,
+        "stage_ms": {
+          "write": 2.0632499999919673,
+          "read": 1.8639580002854927,
+          "integrity": 0.5137079997439287,
+          "cleanup": 0.8954169998105499
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.973476+00:00",
+        "object_key": "data-ecology-probe-b82f3b1e9c5a4c3c86449dc46632be22.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.267833000085375,
+        "stage_ms": {
+          "write": 2.021999999669788,
+          "read": 1.7370409996146918,
+          "integrity": 0.5063339995103888,
+          "cleanup": 0.9857909999482217
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:17.986681+00:00",
+        "object_key": "data-ecology-probe-f338986c292147e294df824b8c67b66c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.527332999714417,
+        "stage_ms": {
+          "write": 2.274583000144048,
+          "read": 1.7711250002321322,
+          "integrity": 0.4792500003532041,
+          "cleanup": 0.8228340002460754
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.000419+00:00",
+        "object_key": "data-ecology-probe-bc863d61824948b88d8123d7e288aa5b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.414250000081665,
+        "stage_ms": {
+          "write": 2.143916999557405,
+          "read": 1.7635839994909475,
+          "integrity": 0.5044169993198011,
+          "cleanup": 0.8567080003558658
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.013907+00:00",
+        "object_key": "data-ecology-probe-e3a5fb3959494366a116c8d422bd16e5.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.57875000029162,
+        "stage_ms": {
+          "write": 2.2402080003303126,
+          "read": 1.8473750005796319,
+          "integrity": 0.487833000079263,
+          "cleanup": 0.8874160002960707
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.027191+00:00",
+        "object_key": "data-ecology-probe-3b3f41788cc443c7a232676a9b9bbbd4.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.501458999584429,
+        "stage_ms": {
+          "write": 2.043665999735822,
+          "read": 1.953541999682784,
+          "integrity": 0.5016249997424893,
+          "cleanup": 0.8769590003794292
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.040768+00:00",
+        "object_key": "data-ecology-probe-23718cfc03254718b0658d8715174745.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.302208000808605,
+        "stage_ms": {
+          "write": 2.0785420001629973,
+          "read": 1.689333000285842,
+          "integrity": 0.5317909999575932,
+          "cleanup": 0.8426670001426828
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.053552+00:00",
+        "object_key": "data-ecology-probe-65637c3c7d484c37ae6c0ede6ae9eaa6.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.5867919998272555,
+        "stage_ms": {
+          "write": 2.155875000426022,
+          "read": 1.908209000248462,
+          "integrity": 0.5203750006330665,
+          "cleanup": 0.7546249998995336
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.066507+00:00",
+        "object_key": "data-ecology-probe-f23bb43ceb79493082dddfb109f25126.bin",
+        "outcome": "unavailable",
+        "failed_stage": "read",
+        "error_type": "HttpError",
+        "cleanup_error": null,
+        "elapsed_ms": 2.7529170001798775,
+        "stage_ms": {
+          "write": 1.7362910002702847,
+          "read": 0.9977500003515161,
+          "cleanup": 0.9081250000235741
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.077956+00:00",
+        "object_key": "data-ecology-probe-101832a5f00748fa83ea852c77d27185.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.9445419997719,
+        "stage_ms": {
+          "write": 1.6895000007934868,
+          "read": 1.7213330002050498,
+          "integrity": 0.5314999998518033,
+          "cleanup": 0.788209000347706
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.091114+00:00",
+        "object_key": "data-ecology-probe-bab059534bd84bf499175f6d5a408abd.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.061833999912778,
+        "stage_ms": {
+          "write": 1.862916999925801,
+          "read": 1.6647499996906845,
+          "integrity": 0.5315830003382871,
+          "cleanup": 0.8740829998714617
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.103803+00:00",
+        "object_key": "data-ecology-probe-ffb5b57dbd4149968660871174c69138.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.149291999965499,
+        "stage_ms": {
+          "write": 1.878541999758454,
+          "read": 1.7142080005214666,
+          "integrity": 0.5542079998122063,
+          "cleanup": 1.613708000149927
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.113816+00:00",
+        "object_key": "data-ecology-probe-d2523f1565fb4fc58595b697a310396f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.135999999765772,
+        "stage_ms": {
+          "write": 2.418999999463267,
+          "read": 2.178458000344108,
+          "integrity": 0.5360420000215527,
+          "cleanup": 2.319958000043698
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.130028+00:00",
+        "object_key": "data-ecology-probe-4800ac210e3f485a9e254c7958487db9.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.281540999931167,
+        "stage_ms": {
+          "write": 2.688874999876134,
+          "read": 2.0422919997145073,
+          "integrity": 0.5475840007420629,
+          "cleanup": 0.9065410004041041
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.143953+00:00",
+        "object_key": "data-ecology-probe-c2af066063bf45028434bb11805ec11f.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.608541000379773,
+        "stage_ms": {
+          "write": 2.1358750000217697,
+          "read": 1.910833999318129,
+          "integrity": 0.5592079996858956,
+          "cleanup": 1.0836659994311049
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.158271+00:00",
+        "object_key": "data-ecology-probe-fc00733c76824f7b99f384afb7af0652.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.231083000377112,
+        "stage_ms": {
+          "write": 2.1242919992801035,
+          "read": 1.6013750000638538,
+          "integrity": 0.5024580004828749,
+          "cleanup": 1.0268749992974335
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.171873+00:00",
+        "object_key": "data-ecology-probe-0e604f247812438db6cf1561e479ccb8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.60300000031566,
+        "stage_ms": {
+          "write": 2.1527079998122645,
+          "read": 1.9466669991743402,
+          "integrity": 0.5012920000808663,
+          "cleanup": 0.7599589998790179
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.184745+00:00",
+        "object_key": "data-ecology-probe-9c4c259ef21c439d89fa6158412268c5.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.9932910003699362,
+        "stage_ms": {
+          "write": 1.6868749999048305,
+          "read": 1.8019999997704872,
+          "integrity": 0.501958000313607,
+          "cleanup": 0.8729589999347809
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.197505+00:00",
+        "object_key": "data-ecology-probe-57504dc14dcb45eeb15e237a4aef4b71.bin",
+        "outcome": "corrupt",
+        "failed_stage": "integrity",
+        "error_type": "sha256_mismatch",
+        "cleanup_error": null,
+        "elapsed_ms": 4.628582999430364,
+        "stage_ms": {
+          "write": 2.194999999119318,
+          "read": 1.8692079993343214,
+          "integrity": 0.5617500000880682,
+          "cleanup": 0.9226669999407022
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.210589+00:00",
+        "object_key": "data-ecology-probe-0055b751757540ef84c90aee0379daf9.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.504083000028913,
+        "stage_ms": {
+          "write": 2.0624170001610764,
+          "read": 1.931374999912805,
+          "integrity": 0.5077920004623593,
+          "cleanup": 0.970833999417664
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.224548+00:00",
+        "object_key": "data-ecology-probe-4853f4acf05f42d88ae96b954df1273b.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 3.999457999270817,
+        "stage_ms": {
+          "write": 1.8152909997297684,
+          "read": 1.6505419998793514,
+          "integrity": 0.5309580001267022,
+          "cleanup": 0.7684580004934105
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.237941+00:00",
+        "object_key": "data-ecology-probe-2675a27f3d064b5d84a9842cded4fdf7.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.57808400005888,
+        "stage_ms": {
+          "write": 2.1526670007006032,
+          "read": 1.890625000669388,
+          "integrity": 0.5320000000210712,
+          "cleanup": 0.8886249997885898
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.251951+00:00",
+        "object_key": "data-ecology-probe-3e620bac5874493a8e0da3e5f0eb49b8.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.890540999440418,
+        "stage_ms": {
+          "write": 2.3691659998803516,
+          "read": 1.9827090000035241,
+          "integrity": 0.5354159993657959,
+          "cleanup": 0.9802919994399417
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.265883+00:00",
+        "object_key": "data-ecology-probe-0cbd07f7bb4540d9bc897e3e4508d05c.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.858000000240281,
+        "stage_ms": {
+          "write": 2.450749999297841,
+          "read": 1.8724580004345626,
+          "integrity": 0.5321250000633881,
+          "cleanup": 0.9237499998562271
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.279940+00:00",
+        "object_key": "data-ecology-probe-73b35464a6b04e4995f04d19cb6a1da0.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.0377079996906104,
+        "stage_ms": {
+          "write": 2.3707919999651494,
+          "read": 2.0747500002471497,
+          "integrity": 0.5886659992029308,
+          "cleanup": 0.9577500004525064
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.294032+00:00",
+        "object_key": "data-ecology-probe-070450ad0a8448e28d960e8e72fff6c9.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.905499999949825,
+        "stage_ms": {
+          "write": 2.2974999992584344,
+          "read": 2.019292000113637,
+          "integrity": 0.5857920004928019,
+          "cleanup": 1.029332999678445
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.308426+00:00",
+        "object_key": "data-ecology-probe-db01f30ca9844eba8d3d464a73d2a7af.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.556541000056313,
+        "stage_ms": {
+          "write": 2.2121250003692694,
+          "read": 1.8090839994329144,
+          "integrity": 0.5325420006556669,
+          "cleanup": 0.9067500004675821
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.322213+00:00",
+        "object_key": "data-ecology-probe-e067c5c36bd94302bd3b7ae252835f9e.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 4.576332999931765,
+        "stage_ms": {
+          "write": 2.3117920000004233,
+          "read": 1.7303330005233875,
+          "integrity": 0.531625000803615,
+          "cleanup": 0.8069590003287885
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.336098+00:00",
+        "object_key": "data-ecology-probe-3783b88976b24e8892c12f221573bb85.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": "HttpError",
+        "elapsed_ms": 4.672875000323984,
+        "stage_ms": {
+          "write": 2.308207999703882,
+          "read": 1.8268750000061118,
+          "integrity": 0.5352079997464898,
+          "cleanup": 0.93054100034351
+        }
+      },
+      {
+        "started_utc": "2026-12-15T17:58:18.350089+00:00",
+        "object_key": "data-ecology-probe-eef6ea5b521849c1b31c7cd9f11e4fa5.bin",
+        "outcome": "ok",
+        "failed_stage": null,
+        "error_type": null,
+        "cleanup_error": null,
+        "elapsed_ms": 5.030250000345404,
+        "stage_ms": {
+          "write": 2.4779999994279933,
+          "read": 2.01333400036674,
+          "integrity": 0.5356660003599245,
+          "cleanup": 0.9858330004135496
+        }
+      }
+    ]
+  }
+]
