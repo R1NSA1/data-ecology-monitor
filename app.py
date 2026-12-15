@@ -119,6 +119,9 @@ def history(actor):
 def state(user):
     data = visible(user)
     score, trend = history(user)
+    copies = {k for k, flags in score["flags"].items() if "duplicate" in flags}
+    score["projected"] = (metrics({k: f for k, f in data.items() if k not in copies}, rules())["index"]
+                          if copies else score["index"])
     users = group("users")
     rows = sorted(observations().values(), key=lambda row: row["sample"]["started_utc"], reverse=True)
     stats = {}
@@ -133,7 +136,7 @@ def state(user):
                 backups=backups() if user["role"] == ADMIN else [],
                 files=[dict(id=k, **{a: b for a, b in v.items() if a != "content"}) for k, v in data.items()],
                 author=os.getenv("AUTHOR_NAME", "Малинин Илья"), contact=os.getenv("AUTHOR_CONTACT", ""),
-                start=os.getenv("PROJECT_START", "15.12.2026"), end=os.getenv("PROJECT_END", "в разработке"))
+                start=os.getenv("PROJECT_START", "15.12.2026"), end=os.getenv("PROJECT_END", "15.12.2026 (стендовая версия)"))
 
 
 def register(data):
@@ -141,6 +144,8 @@ def register(data):
     name = data["name"].strip()
     if not re.fullmatch(r"[а-яА-ЯёЁa-zA-Z0-9._-]{3,48}", name):
         raise ValueError("Логин должен содержать от 3 до 48 букв, цифр или знаков . _ -")
+    if name.casefold() == "demo":
+        raise ValueError("Это имя зарезервировано для учебного каталога")
     if name in users or not 10 <= len(data["password"]) <= 200:
         raise ValueError("Логин занят или пароль короче 10 либо длиннее 200 символов")
     role = OWNER if users else ADMIN

@@ -1,5 +1,6 @@
 """Инвентаризация, правила хранения и интегральная оценка."""
 from collections import Counter
+from copy import deepcopy
 import base64
 from datetime import datetime, timezone, timedelta
 from hashlib import sha256
@@ -13,7 +14,7 @@ DEFAULTS = dict(dark=90, price=2.376, energy=0.01, budget=10,
 
 
 def rules():
-    return group("rules").get("current", DEFAULTS)
+    return group("rules").get("current", deepcopy(DEFAULTS))
 
 
 def age(stamp):
